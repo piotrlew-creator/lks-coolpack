@@ -2,7 +2,7 @@
   "sezon": "2026/2027",
   "rozgrywki": "1. Liga Mężczyzn",
   "zrodlo": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz/1.html",
-  "aktualizacja": "2026-11-19",
+  "aktualizacja": "2026-11-29",
   "miasta": {
     "SKS Fulimpex Starogard Gdański": "Starogard Gdański",
     "GKS Tychy": "Tychy",
@@ -125,7 +125,10 @@
       "data": "2026-11-28T20:00",
       "gospodarz": "ŁKS Coolpack Łódź",
       "gosc": "KSK Qemetica Noteć Inowrocław",
-      "wynik": null,
+      "wynik": [
+        95,
+        101
+      ],
       "link": "https://1lm.pzkosz.pl/mecz/223970/lks-coolpack-lodz---ksk-qemetica-notec-inowroclaw.html",
       "bilety": "https://empikbilety.pl/wydarzenie/lks-coolpack-lodz-sezon-2026-27/lodz-listopad-2026-2"
     },

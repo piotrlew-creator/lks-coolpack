@@ -1,31 +1,31 @@
 {
   "_opis": "Podsumowanie ostatniego meczu na stronie startowej. Aktualizowane po każdym meczu. Pokazuje się tylko, gdy 'link' = link ostatniego rozegranego meczu w terminarz.json.",
-  "link": "https://1lm.pzkosz.pl/mecz/223957/datzzy-kotwica-port-kolobrzeg---lks-coolpack-lodz.html",
+  "link": "https://1lm.pzkosz.pl/mecz/223970/lks-coolpack-lodz---ksk-qemetica-notec-inowroclaw.html",
   "podsumowanie": {
-    "pl": "Pewna wygrana na wyjeździe. ŁKS prowadził przez prawie cały mecz, po trzech kwartach wygrywał 61:52, a czwartą kwartę rozstrzygnął 25:9. Wyraźna przewaga pod koszami: 47 zbiórek wobec 33 rywali. W Kołobrzegu 780 widzów.",
-    "en": "A comfortable away win. ŁKS led for almost the entire game, were 61–52 up after three quarters and won the fourth 25–9. Dominant on the boards too: 47 rebounds to 33. Attendance in Kołobrzeg: 780."
+    "pl": "Mecz rozstrzygnął się dopiero w drugiej dogrywce. ŁKS gonił wynik przez większą część spotkania — Noteć prowadziła nawet 11 punktami, a do przerwy 43:40. Czwartą kwartę łodzianie wygrali 19:16 i doprowadzili do dogrywki (79:79). Pierwsza dogrywka zakończyła się remisem 8:8, drugą Noteć wygrała 14:8. Na trybunach Sport Areny 1910 kibiców.",
+    "en": "The game was only decided in the second overtime. ŁKS were chasing for most of the night: Noteć led by as many as 11 and were 43–40 up at half-time. ŁKS won the fourth quarter 19–16 to force overtime at 79–79. The first overtime ended 8–8, but Noteć took the second 14–8. Attendance at Sport Arena: 1,910."
   },
   "najlepsi": [
     {
-      "zawodnik": "marcel-ponitka",
-      "pkt": 25,
-      "zb": 6,
-      "as": 5,
-      "eval": 31
-    },
-    {
-      "zawodnik": "michal-kolodziej",
-      "pkt": 6,
-      "zb": 3,
+      "zawodnik": "artur-labinowicz",
+      "pkt": 28,
+      "zb": 9,
       "as": 1,
-      "eval": 13
+      "eval": 28
     },
     {
       "zawodnik": "jalen-sullinger",
-      "pkt": 16,
-      "zb": 2,
-      "as": 3,
-      "eval": 12
+      "pkt": 20,
+      "zb": 5,
+      "as": 8,
+      "eval": 25
+    },
+    {
+      "zawodnik": "maciej-bender",
+      "pkt": 14,
+      "zb": 9,
+      "as": 0,
+      "eval": 16
     }
   ]
 }
