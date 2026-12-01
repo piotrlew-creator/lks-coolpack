@@ -8,7 +8,7 @@ import MatchCard from "../components/MatchCard.astro";
 import NewsCard from "../components/NewsCard.astro";
 import Social from "../components/Social.astro";
 import { type Lang, newsUrl, route, t } from "../i18n/ui";
-import { aktualnosci, dataWpisu, paragraphs, pick } from "../lib/data";
+import { aktualnosci, wpisAktualny, dataWpisu, paragraphs, pick } from "../lib/data";
 
 interface Props {
   lang: Lang;
@@ -19,7 +19,7 @@ const d = w.data;
 const tytul = pick(d.tytul, d.tytulEn, lang);
 const lead = pick(d.lead, d.leadEn, lang);
 const tresc = paragraphs(pick(d.tresc, d.trescEn, lang));
-const inne = (await aktualnosci()).filter((x) => x.id !== w.id).slice(0, 3);
+const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x)).slice(0, 3);
 ---
 
 <Base lang={lang} title={tytul} description={lead} alt={{ pl: newsUrl(w.id, "pl"), en: newsUrl(w.id, "en") }} active="aktualnosci" ogType="article">

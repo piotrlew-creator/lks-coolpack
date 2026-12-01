@@ -5,6 +5,7 @@ import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
 import { type Lang, newsUrl, t } from "../i18n/ui";
 import { dataWpisu, pick } from "../lib/data";
+import { polskiCzas } from "../lib/kalendarz";
 
 interface Props {
   w: CollectionEntry<"aktualnosci">;
@@ -18,9 +19,11 @@ const lead = pick(d.lead, d.leadEn, lang);
 const m = d.mecz;
 const rywal = m ? rywalZTerminarza(m.data, m.rywal) : "";
 const md = m ? new Date(m.data + ":00") : null;
+// Wpis z datą ważności chowa się sam w przeglądarce, także zanim strona zostanie przebudowana
+const wygasa = d.wygasa ? polskiCzas(d.wygasa).getTime() : undefined;
 ---
 
-<a class="ncard reveal" href={newsUrl(w.id, lang)} style={`--d:${index * 80}ms`}>
+<a class="ncard reveal" href={newsUrl(w.id, lang)} data-wygasa={wygasa} style={`--d:${index * 80}ms`}>
   <span class="ncard__media">
     {
       d.zdjecie ? (

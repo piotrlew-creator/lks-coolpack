@@ -34,6 +34,12 @@ export async function aktualnosci() {
   return (await getCollection("aktualnosci")).sort((a, b) => b.data.data.getTime() - a.data.data.getTime());
 }
 
+/** Czy wpis ma być jeszcze widoczny na listach (pole „wygasa”, czas polski). */
+export function wpisAktualny(w: { data: { wygasa?: string } }): boolean {
+  const teraz = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Warsaw" }).replace(" ", "T").slice(0, 16);
+  return !w.data.wygasa || w.data.wygasa > teraz;
+}
+
 /** Data publikacji wpisu: „18 listopada 2026” / „18 November 2026”. */
 export function dataWpisu(d: Date, lang: Lang): string {
   return new Intl.DateTimeFormat(lang === "pl" ? "pl-PL" : "en-GB", {

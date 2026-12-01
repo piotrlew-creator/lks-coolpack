@@ -397,6 +397,10 @@ function initHeader() {
 /* ── Karta meczu: odliczanie i chowanie po meczu ─────────────── */
 function initMatch() {
   const now = Date.now();
+  // Wpisy z datą ważności (pole „wygasa”) znikają z list po jej upływie
+  document.querySelectorAll<HTMLElement>(".ncard[data-wygasa]").forEach((card) => {
+    if (now >= Number(card.dataset.wygasa)) (card.closest("li") ?? card).hidden = true;
+  });
   document.querySelectorAll<HTMLElement>(".mcard[data-koniec]").forEach((card) => {
     const koniec = Number(card.dataset.koniec);
     const start = Number(card.dataset.start);

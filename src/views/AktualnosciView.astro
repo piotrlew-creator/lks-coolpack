@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import NewsCard from "../components/NewsCard.astro";
 import { klub } from "../data/klub";
-import { aktualnosci } from "../lib/data";
+import { aktualnosci, wpisAktualny } from "../lib/data";
 import { type Lang, ROUTES, route, t } from "../i18n/ui";
 import { u } from "../lib/url";
 import { kolejnyMecz, miejsceLks, najblizszyMecz } from "../lib/terminarz";
@@ -21,7 +21,7 @@ const wszystkie = await aktualnosci();
 const plakat = (d?: string) => (d ? wszystkie.find((w) => w.data.mecz?.data === d)?.data.zdjecie : undefined);
 // Zapowiedź meczu, który już się odbył, znika z listy (wpis zostaje pod swoim adresem)
 const polskaTeraz = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Warsaw" }).replace(" ", "T").slice(0, 16);
-const wpisy = wszystkie.filter((w) => !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
+const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
 ---
 
 <Base lang={lang} title={t(lang, "news.title")} description={t(lang, "news.lead")} alt={{ pl: u(ROUTES.aktualnosci.pl), en: u(ROUTES.aktualnosci.en) }} active="aktualnosci">

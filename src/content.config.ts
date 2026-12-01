@@ -79,6 +79,9 @@ const aktualnosci = defineCollection({
       tresc: z.string().default(""), // akapity rozdzielone pustą linią
       trescEn: z.string().default(""),
       zdjecie: image().optional(),
+      // Opcjonalnie: do kiedy wpis widać na listach (czas polski, "RRRR-MM-DDTGG:MM").
+      // Potem znika ze strony startowej i z Aktualności; sam wpis zostaje pod swoim adresem.
+      wygasa: z.string().optional(),
       // Opcjonalnie: karta meczu we wpisie
       mecz: z
         .object({
