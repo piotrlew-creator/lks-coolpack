@@ -4,6 +4,7 @@ tytulEn: "Krzysztof Szablowski named ŁKS CoolPack head coach"
 data: 2026-12-01
 wygasa: "2026-12-08T11:00"
 zdjecie: ../../assets/aktualnosci/2026-12-01-krzysztof-szablowski.jpg
+kadr: "50% 8%"
 lead: "Nowym trenerem głównym ŁKS CoolPack Łódź został Krzysztof Szablowski. Nikola Avramović zostaje w sztabie jako asystent trenera."
 leadEn: "Krzysztof Szablowski is the new head coach of ŁKS CoolPack Łódź. Nikola Avramović stays on the coaching staff as assistant coach."
 tresc: |

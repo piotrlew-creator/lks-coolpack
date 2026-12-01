@@ -27,7 +27,7 @@ const wygasa = d.wygasa ? polskiCzas(d.wygasa).getTime() : undefined;
   <span class="ncard__media">
     {
       d.zdjecie ? (
-        <Image src={d.zdjecie} alt="" widths={[400, 600, 800]} sizes="(min-width: 900px) 400px, 92vw" loading="lazy" />
+        <Image src={d.zdjecie} alt="" widths={[400, 600, 800]} sizes="(min-width: 900px) 400px, 92vw" loading="lazy" style={`object-position: ${d.kadr}`} />
       ) : m && md ? (
         <span class="ncard__match" aria-hidden="true">
           <span class="ncard__big">

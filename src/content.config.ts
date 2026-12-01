@@ -79,6 +79,9 @@ const aktualnosci = defineCollection({
       tresc: z.string().default(""), // akapity rozdzielone pustą linią
       trescEn: z.string().default(""),
       zdjecie: image().optional(),
+      // Który fragment zdjęcia ma być zawsze widoczny w kafelku (kafelek przycina zdjęcie do 16:9),
+      // np. "50% 10%" = środek w poziomie, blisko góry (głowa osoby na zdjęciu portretowym)
+      kadr: z.string().default("50% 50%"),
       // Opcjonalnie: do kiedy wpis widać na listach (czas polski, "RRRR-MM-DDTGG:MM").
       // Potem znika ze strony startowej i z Aktualności; sam wpis zostaje pod swoim adresem.
       wygasa: z.string().optional(),
