@@ -84,6 +84,14 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
           <h2 id="news-h" class="h-lg">{t(lang, "news.title")}</h2>
         </div>
       </div>
+      {/* Ogłoszenia Klubu na górze, nad najbliższym meczem */}
+      {
+        wpisy.length > 0 && (
+          <ul class="news-home__list" role="list">
+            {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
+          </ul>
+        )
+      }
       {
         mecz && (
           <div class="news-home__match reveal">
@@ -107,13 +115,6 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
         </div>
         <a class="btn" href={route("terminarz", lang)}>{t(lang, "match.none.cta")}</a>
       </div>
-      {
-        wpisy.length > 0 && (
-          <ul class="news-home__list" role="list">
-            {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
-          </ul>
-        )
-      }
     </div>
   </section>
 
@@ -460,7 +461,7 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
   }
   .news-home__list {
     list-style: none;
-    margin: 0;
+    margin: 0 0 18px;
     padding: 0;
     display: grid;
     gap: 18px;

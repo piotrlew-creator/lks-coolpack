@@ -223,6 +223,7 @@ const prawa = m ? (m.dom ? { n: m.rywal, p: m.rywalPkt, lks: false } : { n: "ŁK
     font-size: clamp(17px, 2vw, 22px);
     line-height: 1.1;
     text-transform: uppercase;
+    overflow-wrap: break-word;
   }
   .last__team:last-child {
     text-align: right;
@@ -336,6 +337,25 @@ const prawa = m ? (m.dom ? { n: m.rywal, p: m.rywalPkt, lks: false } : { n: "ŁK
     }
     .last__table {
       min-width: 240px;
+    }
+  }
+  /* telefon: wynik na górze, nazwy drużyn pod nim — długie nazwy (np. Inowrocław) mieszczą się w ramce */
+  @media (max-width: 560px) {
+    .last__score {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-areas: "pts pts" "l r";
+      row-gap: 10px;
+      align-items: start;
+    }
+    .last__team:first-child {
+      grid-area: l;
+    }
+    .last__team:last-child {
+      grid-area: r;
+    }
+    .last__pts {
+      grid-area: pts;
+      justify-self: center;
     }
   }
   @media (max-width: 640px) {

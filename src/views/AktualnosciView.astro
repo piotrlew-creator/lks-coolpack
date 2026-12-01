@@ -33,6 +33,11 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
       <section class="section news-list-sec" aria-labelledby="ogl-h">
         <div class="wrap">
           <h2 id="ogl-h" class="h-md social-h">{t(lang, "news.notices")}</h2>
+          {wpisy.length > 0 && (
+            <ul class="news-list" role="list">
+              {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
+            </ul>
+          )}
           {mecz && (
             <div class="news-home__match ogl-match">
               <MatchCard lang={lang} data={mecz.data} rywal={mecz.rywal} dom={mecz.dom} miejsce={mecz.hala} bilety={mecz.bilety} transmisja={mecz.transmisja} ics={mecz.ics} mapa={mecz.mapa} plakat={plakat(mecz.data)} />
@@ -42,11 +47,6 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
             <div class="news-home__match ogl-match" data-zapas hidden>
               <MatchCard lang={lang} data={kolejnyMecz.data} rywal={kolejnyMecz.rywal} dom={kolejnyMecz.dom} miejsce={kolejnyMecz.hala} bilety={kolejnyMecz.bilety} transmisja={kolejnyMecz.transmisja} ics={kolejnyMecz.ics} mapa={kolejnyMecz.mapa} plakat={plakat(kolejnyMecz.data)} />
             </div>
-          )}
-          {wpisy.length > 0 && (
-            <ul class="news-list" role="list">
-              {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
-            </ul>
           )}
         </div>
       </section>
@@ -137,7 +137,7 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
   }
   .news-list {
     list-style: none;
-    margin: 0;
+    margin: 0 0 18px;
     padding: 0;
     display: grid;
     gap: 18px;
