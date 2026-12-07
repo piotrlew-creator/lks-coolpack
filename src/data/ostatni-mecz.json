@@ -1,31 +1,31 @@
 {
   "_opis": "Podsumowanie ostatniego meczu na stronie startowej. Aktualizowane po każdym meczu. Pokazuje się tylko, gdy 'link' = link ostatniego rozegranego meczu w terminarz.json.",
-  "link": "https://1lm.pzkosz.pl/mecz/223970/lks-coolpack-lodz---ksk-qemetica-notec-inowroclaw.html",
+  "link": "https://1lm.pzkosz.pl/mecz/223974/zdrovo-polonia-1912-leszno---lks-coolpack-lodz.html",
   "podsumowanie": {
-    "pl": "Mecz rozstrzygnął się dopiero w drugiej dogrywce. ŁKS gonił wynik przez większą część spotkania — Noteć prowadziła nawet 11 punktami, a do przerwy 43:40. Czwartą kwartę łodzianie wygrali 19:16 i doprowadzili do dogrywki (79:79). Pierwsza dogrywka zakończyła się remisem 8:8, drugą Noteć wygrała 14:8. Na trybunach Sport Areny 1910 kibiców.",
-    "en": "The game was only decided in the second overtime. ŁKS were chasing for most of the night: Noteć led by as many as 11 and were 43–40 up at half-time. ŁKS won the fourth quarter 19–16 to force overtime at 79–79. The first overtime ended 8–8, but Noteć took the second 14–8. Attendance at Sport Arena: 1,910."
+    "pl": "Pierwsza porażka lidera w tym sezonie. Polonia prowadziła po pierwszej kwarcie 31:21, ale do przerwy był już remis 48:48. Trzecią kwartę ŁKS wygrał 35:16 i odskoczył nawet na 25 punktów. Świetna skuteczność: 52% z gry i 14 celnych trójek. Na trybunach w Lesznie 1337 widzów.",
+    "en": "The league leaders’ first defeat of the season. Polonia led 31–21 after the first quarter, but it was 48–48 at half-time. ŁKS won the third quarter 35–16 and went as many as 25 points up. Sharp shooting: 52% from the field and 14 three-pointers. Attendance in Leszno: 1,337."
   },
   "najlepsi": [
     {
-      "zawodnik": "artur-labinowicz",
-      "pkt": 28,
-      "zb": 9,
-      "as": 1,
-      "eval": 28
+      "zawodnik": "michal-kolodziej",
+      "pkt": 24,
+      "zb": 7,
+      "as": 3,
+      "eval": 26
+    },
+    {
+      "zawodnik": "aleksander-lewandowski",
+      "pkt": 20,
+      "zb": 3,
+      "as": 10,
+      "eval": 26
     },
     {
       "zawodnik": "jalen-sullinger",
-      "pkt": 20,
-      "zb": 5,
-      "as": 8,
-      "eval": 25
-    },
-    {
-      "zawodnik": "maciej-bender",
-      "pkt": 14,
-      "zb": 9,
-      "as": 0,
-      "eval": 16
+      "pkt": 17,
+      "zb": 4,
+      "as": 5,
+      "eval": 21
     }
   ]
 }

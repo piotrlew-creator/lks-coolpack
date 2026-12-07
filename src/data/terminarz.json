@@ -2,7 +2,7 @@
   "sezon": "2026/2027",
   "rozgrywki": "1. Liga Mężczyzn",
   "zrodlo": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz/1.html",
-  "aktualizacja": "2026-11-29",
+  "aktualizacja": "2026-12-06",
   "miasta": {
     "SKS Fulimpex Starogard Gdański": "Starogard Gdański",
     "GKS Tychy": "Tychy",
@@ -136,7 +136,10 @@
       "data": "2026-12-05T20:00",
       "gospodarz": "Zdrovo Polonia 1912 Leszno",
       "gosc": "ŁKS Coolpack Łódź",
-      "wynik": null,
+      "wynik": [
+        84,
+        103
+      ],
       "link": "https://1lm.pzkosz.pl/mecz/223974/zdrovo-polonia-1912-leszno---lks-coolpack-lodz.html"
     },
     {
@@ -161,7 +164,7 @@
       "link": "https://1lm.pzkosz.pl/mecz/224000/lks-coolpack-lodz---kks-polonia-warszawa.html"
     },
     {
-      "data": "2027-01-02",
+      "data": "2027-01-03T15:00",
       "gospodarz": "ŁKS Coolpack Łódź",
       "gosc": "SKS Fulimpex Starogard Gdański",
       "wynik": null,

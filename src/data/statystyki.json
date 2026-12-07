@@ -1,83 +1,83 @@
 {
   "sezon": "2026/2027",
   "zrodlo": "1lm.pzkosz.pl",
-  "aktualizacja": "2026-11-29",
+  "aktualizacja": "2026-12-06",
   "zawodnicy": {
     "artur-labinowicz": {
-      "mecze": 11,
-      "wPiatce": 4,
-      "minuty": "288:22",
-      "minutyNaMecz": "26:12",
-      "punkty": 175,
-      "punktyNaMecz": 15.9,
+      "mecze": 12,
+      "wPiatce": 5,
+      "minuty": "312:46",
+      "minutyNaMecz": "26:03",
+      "punkty": 194,
+      "punktyNaMecz": 16.2,
       "za2": {
-        "c": 45,
-        "w": 78
+        "c": 50,
+        "w": 88
       },
       "za3": {
-        "c": 18,
-        "w": 50
+        "c": 19,
+        "w": 54
       },
       "zGry": {
-        "c": 63,
-        "w": 128
+        "c": 69,
+        "w": 142
       },
       "za1": {
-        "c": 31,
-        "w": 44
+        "c": 37,
+        "w": 51
       },
-      "zbiorki": 61,
-      "zbiorkiNaMecz": 5.5,
+      "zbiorki": 70,
+      "zbiorkiNaMecz": 5.8,
       "asysty": 16,
-      "asystyNaMecz": 1.5,
-      "bloki": 8,
-      "blokiNaMecz": 0.7,
-      "eval": 179,
-      "evalNaMecz": 16.3,
-      "plusMinus": 15,
-      "straty": 19,
-      "stratyNaMecz": 1.7,
-      "przechwyty": 16,
-      "przechwytyNaMecz": 1.5,
-      "plusMinusNaMecz": 1.4
+      "asystyNaMecz": 1.3,
+      "bloki": 9,
+      "blokiNaMecz": 0.8,
+      "eval": 198,
+      "evalNaMecz": 16.5,
+      "plusMinus": 41,
+      "straty": 21,
+      "stratyNaMecz": 1.8,
+      "przechwyty": 17,
+      "przechwytyNaMecz": 1.4,
+      "plusMinusNaMecz": 3.4
     },
     "jalen-sullinger": {
-      "mecze": 11,
-      "wPiatce": 9,
-      "minuty": "304:49",
-      "minutyNaMecz": "27:42",
-      "punkty": 167,
-      "punktyNaMecz": 15.2,
+      "mecze": 12,
+      "wPiatce": 10,
+      "minuty": "341:33",
+      "minutyNaMecz": "28:27",
+      "punkty": 184,
+      "punktyNaMecz": 15.3,
       "za2": {
-        "c": 41,
-        "w": 78
+        "c": 47,
+        "w": 86
       },
       "za3": {
-        "c": 20,
-        "w": 53
+        "c": 21,
+        "w": 57
       },
       "zGry": {
-        "c": 61,
-        "w": 131
+        "c": 68,
+        "w": 143
       },
       "za1": {
-        "c": 25,
-        "w": 28
+        "c": 27,
+        "w": 30
       },
-      "zbiorki": 16,
-      "zbiorkiNaMecz": 1.5,
-      "asysty": 56,
+      "zbiorki": 20,
+      "zbiorkiNaMecz": 1.7,
+      "asysty": 61,
       "asystyNaMecz": 5.1,
       "bloki": 0,
       "blokiNaMecz": 0.0,
-      "eval": 150,
-      "evalNaMecz": 13.6,
-      "plusMinus": 92,
-      "straty": 25,
-      "stratyNaMecz": 2.3,
-      "przechwyty": 9,
-      "przechwytyNaMecz": 0.8,
-      "plusMinusNaMecz": 8.4
+      "eval": 171,
+      "evalNaMecz": 14.2,
+      "plusMinus": 109,
+      "straty": 27,
+      "stratyNaMecz": 2.2,
+      "przechwyty": 11,
+      "przechwytyNaMecz": 0.9,
+      "plusMinusNaMecz": 9.1
     },
     "marcel-ponitka": {
       "mecze": 10,
@@ -118,156 +118,156 @@
       "plusMinusNaMecz": 7.5
     },
     "michal-kolodziej": {
-      "mecze": 11,
-      "wPiatce": 11,
-      "minuty": "309:19",
-      "minutyNaMecz": "28:07",
-      "punkty": 129,
-      "punktyNaMecz": 11.7,
+      "mecze": 12,
+      "wPiatce": 12,
+      "minuty": "345:52",
+      "minutyNaMecz": "28:49",
+      "punkty": 153,
+      "punktyNaMecz": 12.8,
       "za2": {
-        "c": 35,
-        "w": 59
+        "c": 39,
+        "w": 67
       },
       "za3": {
-        "c": 15,
-        "w": 37
+        "c": 20,
+        "w": 45
       },
       "zGry": {
-        "c": 50,
-        "w": 96
+        "c": 59,
+        "w": 112
       },
       "za1": {
+        "c": 15,
+        "w": 26
+      },
+      "zbiorki": 66,
+      "zbiorkiNaMecz": 5.5,
+      "asysty": 15,
+      "asystyNaMecz": 1.2,
+      "bloki": 2,
+      "blokiNaMecz": 0.2,
+      "eval": 165,
+      "evalNaMecz": 13.8,
+      "plusMinus": 93,
+      "straty": 19,
+      "stratyNaMecz": 1.6,
+      "przechwyty": 12,
+      "przechwytyNaMecz": 1.0,
+      "plusMinusNaMecz": 7.8
+    },
+    "marcin-tomaszewski": {
+      "mecze": 12,
+      "wPiatce": 6,
+      "minuty": "215:53",
+      "minutyNaMecz": "17:59",
+      "punkty": 84,
+      "punktyNaMecz": 7.0,
+      "za2": {
         "c": 14,
         "w": 24
       },
-      "zbiorki": 59,
-      "zbiorkiNaMecz": 5.4,
-      "asysty": 12,
-      "asystyNaMecz": 1.1,
-      "bloki": 2,
-      "blokiNaMecz": 0.2,
-      "eval": 139,
-      "evalNaMecz": 12.6,
-      "plusMinus": 70,
-      "straty": 18,
-      "stratyNaMecz": 1.6,
-      "przechwyty": 11,
-      "przechwytyNaMecz": 1.0,
-      "plusMinusNaMecz": 6.4
-    },
-    "marcin-tomaszewski": {
-      "mecze": 11,
-      "wPiatce": 6,
-      "minuty": "197:56",
-      "minutyNaMecz": "17:59",
-      "punkty": 78,
-      "punktyNaMecz": 7.1,
-      "za2": {
-        "c": 14,
-        "w": 23
-      },
       "za3": {
-        "c": 12,
-        "w": 32
+        "c": 14,
+        "w": 34
       },
       "zGry": {
-        "c": 26,
-        "w": 55
+        "c": 28,
+        "w": 58
       },
       "za1": {
         "c": 14,
         "w": 16
       },
-      "zbiorki": 18,
+      "zbiorki": 19,
       "zbiorkiNaMecz": 1.6,
-      "asysty": 15,
+      "asysty": 17,
       "asystyNaMecz": 1.4,
       "bloki": 2,
       "blokiNaMecz": 0.2,
-      "eval": 82,
-      "evalNaMecz": 7.5,
-      "plusMinus": 84,
-      "straty": 5,
-      "stratyNaMecz": 0.5,
-      "przechwyty": 5,
+      "eval": 88,
+      "evalNaMecz": 7.3,
+      "plusMinus": 83,
+      "straty": 8,
+      "stratyNaMecz": 0.7,
+      "przechwyty": 6,
       "przechwytyNaMecz": 0.5,
-      "plusMinusNaMecz": 7.6
+      "plusMinusNaMecz": 6.9
     },
     "adam-lapeta": {
-      "mecze": 11,
-      "wPiatce": 3,
-      "minuty": "201:25",
-      "minutyNaMecz": "18:18",
-      "punkty": 69,
+      "mecze": 12,
+      "wPiatce": 4,
+      "minuty": "223:51",
+      "minutyNaMecz": "18:39",
+      "punkty": 76,
       "punktyNaMecz": 6.3,
       "za2": {
-        "c": 23,
-        "w": 41
+        "c": 26,
+        "w": 46
       },
       "za3": {
         "c": 0,
         "w": 0
       },
       "zGry": {
-        "c": 23,
-        "w": 41
-      },
-      "za1": {
-        "c": 23,
-        "w": 36
-      },
-      "zbiorki": 54,
-      "zbiorkiNaMecz": 4.9,
-      "asysty": 7,
-      "asystyNaMecz": 0.6,
-      "bloki": 13,
-      "blokiNaMecz": 1.2,
-      "eval": 108,
-      "evalNaMecz": 9.8,
-      "plusMinus": 14,
-      "straty": 11,
-      "stratyNaMecz": 1.0,
-      "przechwyty": 7,
-      "przechwytyNaMecz": 0.6,
-      "plusMinusNaMecz": 1.3
-    },
-    "aleksander-lewandowski": {
-      "mecze": 9,
-      "wPiatce": 0,
-      "minuty": "188:40",
-      "minutyNaMecz": "20:57",
-      "punkty": 74,
-      "punktyNaMecz": 8.2,
-      "za2": {
-        "c": 15,
-        "w": 26
-      },
-      "za3": {
-        "c": 9,
-        "w": 20
-      },
-      "zGry": {
-        "c": 24,
+        "c": 26,
         "w": 46
       },
       "za1": {
-        "c": 17,
-        "w": 22
+        "c": 24,
+        "w": 39
       },
-      "zbiorki": 29,
+      "zbiorki": 60,
+      "zbiorkiNaMecz": 5.0,
+      "asysty": 9,
+      "asystyNaMecz": 0.8,
+      "bloki": 14,
+      "blokiNaMecz": 1.2,
+      "eval": 120,
+      "evalNaMecz": 10.0,
+      "plusMinus": 35,
+      "straty": 11,
+      "stratyNaMecz": 0.9,
+      "przechwyty": 7,
+      "przechwytyNaMecz": 0.6,
+      "plusMinusNaMecz": 2.9
+    },
+    "aleksander-lewandowski": {
+      "mecze": 10,
+      "wPiatce": 1,
+      "minuty": "221:10",
+      "minutyNaMecz": "22:07",
+      "punkty": 94,
+      "punktyNaMecz": 9.4,
+      "za2": {
+        "c": 18,
+        "w": 30
+      },
+      "za3": {
+        "c": 12,
+        "w": 27
+      },
+      "zGry": {
+        "c": 30,
+        "w": 57
+      },
+      "za1": {
+        "c": 22,
+        "w": 30
+      },
+      "zbiorki": 32,
       "zbiorkiNaMecz": 3.2,
-      "asysty": 23,
-      "asystyNaMecz": 2.6,
+      "asysty": 33,
+      "asystyNaMecz": 3.3,
       "bloki": 2,
       "blokiNaMecz": 0.2,
-      "eval": 99,
-      "evalNaMecz": 11.0,
-      "plusMinus": 33,
+      "eval": 125,
+      "evalNaMecz": 12.5,
+      "plusMinus": 53,
       "straty": 7,
-      "stratyNaMecz": 0.8,
-      "przechwyty": 5,
+      "stratyNaMecz": 0.7,
+      "przechwyty": 6,
       "przechwytyNaMecz": 0.6,
-      "plusMinusNaMecz": 3.7
+      "plusMinusNaMecz": 5.3
     },
     "maciej-bender": {
       "mecze": 10,
@@ -346,50 +346,50 @@
       "plusMinusNaMecz": 0.1
     },
     "iwo-mackowiak": {
-      "mecze": 10,
+      "mecze": 11,
       "wPiatce": 0,
-      "minuty": "90:32",
-      "minutyNaMecz": "9:03",
-      "punkty": 28,
+      "minuty": "102:18",
+      "minutyNaMecz": "9:18",
+      "punkty": 31,
       "punktyNaMecz": 2.8,
       "za2": {
         "c": 0,
         "w": 2
       },
       "za3": {
-        "c": 8,
-        "w": 24
+        "c": 9,
+        "w": 29
       },
       "zGry": {
-        "c": 8,
-        "w": 26
+        "c": 9,
+        "w": 31
       },
       "za1": {
         "c": 4,
         "w": 4
       },
-      "zbiorki": 7,
+      "zbiorki": 8,
       "zbiorkiNaMecz": 0.7,
       "asysty": 1,
       "asystyNaMecz": 0.1,
       "bloki": 1,
       "blokiNaMecz": 0.1,
-      "eval": 17,
-      "evalNaMecz": 1.7,
-      "plusMinus": 13,
+      "eval": 18,
+      "evalNaMecz": 1.6,
+      "plusMinus": 3,
       "straty": 3,
       "stratyNaMecz": 0.3,
-      "przechwyty": 1,
-      "przechwytyNaMecz": 0.1,
-      "plusMinusNaMecz": 1.3
+      "przechwyty": 2,
+      "przechwytyNaMecz": 0.2,
+      "plusMinusNaMecz": 0.3
     },
     "jakub-motylewski": {
-      "mecze": 8,
+      "mecze": 9,
       "wPiatce": 2,
-      "minuty": "77:24",
-      "minutyNaMecz": "9:40",
+      "minuty": "85:37",
+      "minutyNaMecz": "9:30",
       "punkty": 14,
-      "punktyNaMecz": 1.8,
+      "punktyNaMecz": 1.6,
       "za2": {
         "c": 2,
         "w": 5
@@ -407,57 +407,57 @@
         "w": 12
       },
       "zbiorki": 15,
-      "zbiorkiNaMecz": 1.9,
+      "zbiorkiNaMecz": 1.7,
       "asysty": 2,
       "asystyNaMecz": 0.2,
       "bloki": 2,
       "blokiNaMecz": 0.2,
       "eval": 24,
-      "evalNaMecz": 3.0,
-      "plusMinus": -4,
+      "evalNaMecz": 2.7,
+      "plusMinus": -1,
       "straty": 6,
-      "stratyNaMecz": 0.8,
+      "stratyNaMecz": 0.7,
       "przechwyty": 2,
       "przechwytyNaMecz": 0.2,
-      "plusMinusNaMecz": -0.5
+      "plusMinusNaMecz": -0.1
     },
     "igor-urban": {
-      "mecze": 7,
+      "mecze": 8,
       "wPiatce": 4,
-      "minuty": "51:12",
-      "minutyNaMecz": "7:18",
-      "punkty": 10,
-      "punktyNaMecz": 1.4,
+      "minuty": "60:39",
+      "minutyNaMecz": "7:34",
+      "punkty": 17,
+      "punktyNaMecz": 2.1,
       "za2": {
-        "c": 3,
-        "w": 8
+        "c": 5,
+        "w": 10
       },
       "za3": {
-        "c": 1,
-        "w": 4
+        "c": 2,
+        "w": 7
       },
       "zGry": {
-        "c": 4,
-        "w": 12
+        "c": 7,
+        "w": 17
       },
       "za1": {
         "c": 1,
         "w": 4
       },
-      "zbiorki": 7,
-      "zbiorkiNaMecz": 1.0,
-      "asysty": 2,
-      "asystyNaMecz": 0.3,
+      "zbiorki": 10,
+      "zbiorkiNaMecz": 1.2,
+      "asysty": 3,
+      "asystyNaMecz": 0.4,
       "bloki": 0,
       "blokiNaMecz": 0.0,
-      "eval": 5,
-      "evalNaMecz": 0.7,
-      "plusMinus": -21,
-      "straty": 4,
+      "eval": 13,
+      "evalNaMecz": 1.6,
+      "plusMinus": -25,
+      "straty": 5,
       "stratyNaMecz": 0.6,
       "przechwyty": 1,
       "przechwytyNaMecz": 0.1,
-      "plusMinusNaMecz": -3.0
+      "plusMinusNaMecz": -3.1
     }
   }
 }
