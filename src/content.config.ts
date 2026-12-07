@@ -85,6 +85,22 @@ const aktualnosci = defineCollection({
       // Opcjonalnie: do kiedy wpis widać na listach (czas polski, "RRRR-MM-DDTGG:MM").
       // Potem znika ze strony startowej i z Aktualności; sam wpis zostaje pod swoim adresem.
       wygasa: z.string().optional(),
+      // Opcjonalnie: wywiad (pytania i odpowiedzi) — wpis dostaje wtedy układ wywiadu
+      wywiad: z
+        .object({
+          rozmowca: z.string(),
+          inicjaly: z.string(),
+          rola: z.string().default(""),
+          rolaEn: z.string().default(""),
+          zawodnik: z.string().optional(), // slug zawodnika → link do jego profilu
+          autor: z.string().default(""),
+          autorEn: z.string().default(""),
+          cytat: z.string().optional(), // wyróżniony cytat w środku wywiadu
+          cytatPo: z.number().default(99), // po którym pytaniu pokazać cytat
+          pytania: z.array(z.object({ p: z.string(), o: z.string() })),
+          zakonczenie: z.string().optional(),
+        })
+        .optional(),
       // Opcjonalnie: karta meczu we wpisie
       mecz: z
         .object({
