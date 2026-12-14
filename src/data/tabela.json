@@ -1,15 +1,15 @@
 {
   "sezon": "2026/2027",
   "zrodlo": "https://1lm.pzkosz.pl/tabele.html",
-  "aktualizacja": "2026-12-06",
+  "aktualizacja": "2026-12-13",
   "druzyny": [
     {
       "miejsce": 1,
       "druzyna": "Zdrovo Polonia 1912 Leszno",
-      "pkt": 23,
-      "mecze": 12,
+      "pkt": 25,
+      "mecze": 13,
       "bilans": [
-        11,
+        12,
         1
       ],
       "dom": [
@@ -17,53 +17,28 @@
         1
       ],
       "wyjazd": [
-        4,
+        5,
         0
       ],
       "kosze": [
-        1065,
-        903
+        1163,
+        977
       ],
-      "roznica": 162,
+      "roznica": 186,
       "strefa": "playoff",
       "link": "https://1lm.pzkosz.pl/druzyny/d/14460/zdrovo-polonia-1912-leszno.html"
     },
     {
       "miejsce": 2,
-      "druzyna": "PGE Spójnia Stargard",
-      "pkt": 20,
-      "mecze": 12,
-      "bilans": [
-        8,
-        4
-      ],
-      "dom": [
-        4,
-        0
-      ],
-      "wyjazd": [
-        4,
-        4
-      ],
-      "kosze": [
-        1091,
-        1072
-      ],
-      "roznica": 19,
-      "strefa": "playoff",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/3022/pge-spojnia-stargard.html"
-    },
-    {
-      "miejsce": 3,
       "druzyna": "ŁKS Coolpack Łódź",
-      "pkt": 20,
-      "mecze": 12,
+      "pkt": 22,
+      "mecze": 13,
       "bilans": [
-        8,
+        9,
         4
       ],
       "dom": [
-        3,
+        4,
         2
       ],
       "wyjazd": [
@@ -71,46 +46,71 @@
         2
       ],
       "kosze": [
-        1088,
-        977
+        1184,
+        1055
       ],
-      "roznica": 111,
+      "roznica": 129,
       "strefa": "playoff",
       "link": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz.html"
     },
     {
-      "miejsce": 4,
-      "druzyna": "Enea Basket Poznań",
-      "pkt": 20,
-      "mecze": 12,
+      "miejsce": 3,
+      "druzyna": "PGE Spójnia Stargard",
+      "pkt": 21,
+      "mecze": 13,
       "bilans": [
         8,
+        5
+      ],
+      "dom": [
+        4,
+        1
+      ],
+      "wyjazd": [
+        4,
         4
+      ],
+      "kosze": [
+        1182,
+        1168
+      ],
+      "roznica": 14,
+      "strefa": "playoff",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/3022/pge-spojnia-stargard.html"
+    },
+    {
+      "miejsce": 4,
+      "druzyna": "Enea Basket Poznań",
+      "pkt": 21,
+      "mecze": 13,
+      "bilans": [
+        8,
+        5
       ],
       "dom": [
         6,
-        1
+        2
       ],
       "wyjazd": [
         2,
         3
       ],
       "kosze": [
-        1096,
-        1012
+        1170,
+        1094
       ],
-      "roznica": 84,
+      "roznica": 76,
       "strefa": "playoff",
       "link": "https://1lm.pzkosz.pl/druzyny/d/7641/enea-basket-poznan.html"
     },
     {
       "miejsce": 5,
-      "druzyna": "KSK Qemetica Noteć Inowrocław",
-      "pkt": 20,
-      "mecze": 12,
+      "druzyna": "Decka Pelplin",
+      "pkt": 21,
+      "mecze": 13,
       "bilans": [
         8,
-        4
+        5
       ],
       "dom": [
         5,
@@ -118,177 +118,152 @@
       ],
       "wyjazd": [
         3,
-        3
-      ],
-      "kosze": [
-        979,
-        965
-      ],
-      "roznica": 14,
-      "strefa": "playoff",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/11297/ksk-qemetica-notec-inowroclaw.html"
-    },
-    {
-      "miejsce": 6,
-      "druzyna": "WKK Active Hotel Wrocław",
-      "pkt": 19,
-      "mecze": 12,
-      "bilans": [
-        7,
-        5
-      ],
-      "dom": [
-        6,
-        2
-      ],
-      "wyjazd": [
-        1,
-        3
-      ],
-      "kosze": [
-        1021,
-        1031
-      ],
-      "roznica": -10,
-      "strefa": "playoff",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/3009/wkk-active-hotel-wroclaw.html"
-    },
-    {
-      "miejsce": 7,
-      "druzyna": "Decka Pelplin",
-      "pkt": 19,
-      "mecze": 12,
-      "bilans": [
-        7,
-        5
-      ],
-      "dom": [
-        5,
-        1
-      ],
-      "wyjazd": [
-        2,
         4
       ],
       "kosze": [
-        1137,
-        1115
+        1238,
+        1199
       ],
-      "roznica": 22,
+      "roznica": 39,
       "strefa": "playoff",
       "link": "https://1lm.pzkosz.pl/druzyny/d/7625/decka-pelplin.html"
     },
     {
-      "miejsce": 8,
-      "druzyna": "KKS Polonia Warszawa",
-      "pkt": 18,
-      "mecze": 12,
+      "miejsce": 6,
+      "druzyna": "KSK Qemetica Noteć Inowrocław",
+      "pkt": 21,
+      "mecze": 13,
       "bilans": [
-        6,
-        6
+        8,
+        5
       ],
       "dom": [
-        4,
-        3
-      ],
-      "wyjazd": [
-        2,
-        3
-      ],
-      "kosze": [
-        1048,
-        1088
-      ],
-      "roznica": -40,
-      "strefa": "playoff",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/9523/kks-polonia-warszawa.html"
-    },
-    {
-      "miejsce": 9,
-      "druzyna": "OPTeam Resovia Rzeszów",
-      "pkt": 18,
-      "mecze": 12,
-      "bilans": [
-        6,
-        6
-      ],
-      "dom": [
-        4,
-        4
-      ],
-      "wyjazd": [
-        2,
-        2
-      ],
-      "kosze": [
-        1022,
-        1050
-      ],
-      "roznica": -28,
-      "strefa": "",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/14302/opteam-resovia-rzeszow.html"
-    },
-    {
-      "miejsce": 10,
-      "druzyna": "Solvera Sokół Łańcut",
-      "pkt": 17,
-      "mecze": 12,
-      "bilans": [
         5,
-        7
-      ],
-      "dom": [
-        2,
-        2
+        1
       ],
       "wyjazd": [
         3,
-        5
+        4
       ],
       "kosze": [
-        1032,
-        1025
+        1056,
+        1055
       ],
-      "roznica": 7,
-      "strefa": "",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/12772/solvera-sokol-lancut.html"
+      "roznica": 1,
+      "strefa": "playoff",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/11297/ksk-qemetica-notec-inowroclaw.html"
     },
     {
-      "miejsce": 11,
-      "druzyna": "GKS Tychy",
-      "pkt": 17,
-      "mecze": 12,
+      "miejsce": 7,
+      "druzyna": "WKK Active Hotel Wrocław",
+      "pkt": 20,
+      "mecze": 13,
       "bilans": [
-        5,
-        7
+        7,
+        6
       ],
       "dom": [
-        4,
-        3
+        6,
+        2
       ],
       "wyjazd": [
         1,
         4
       ],
       "kosze": [
-        965,
-        975
+        1099,
+        1127
       ],
-      "roznica": -10,
+      "roznica": -28,
+      "strefa": "playoff",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/3009/wkk-active-hotel-wroclaw.html"
+    },
+    {
+      "miejsce": 8,
+      "druzyna": "OPTeam Resovia Rzeszów",
+      "pkt": 20,
+      "mecze": 13,
+      "bilans": [
+        7,
+        6
+      ],
+      "dom": [
+        4,
+        4
+      ],
+      "wyjazd": [
+        3,
+        2
+      ],
+      "kosze": [
+        1118,
+        1141
+      ],
+      "roznica": -23,
+      "strefa": "playoff",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/14302/opteam-resovia-rzeszow.html"
+    },
+    {
+      "miejsce": 9,
+      "druzyna": "GKS Tychy",
+      "pkt": 19,
+      "mecze": 13,
+      "bilans": [
+        6,
+        7
+      ],
+      "dom": [
+        4,
+        3
+      ],
+      "wyjazd": [
+        2,
+        4
+      ],
+      "kosze": [
+        1047,
+        1049
+      ],
+      "roznica": -2,
       "strefa": "",
       "link": "https://1lm.pzkosz.pl/druzyny/d/785/gks-tychy.html"
     },
     {
-      "miejsce": 12,
-      "druzyna": "Datzzy Kotwica Port Kołobrzeg",
-      "pkt": 17,
-      "mecze": 12,
+      "miejsce": 10,
+      "druzyna": "KKS Polonia Warszawa",
+      "pkt": 19,
+      "mecze": 13,
       "bilans": [
-        5,
+        6,
         7
       ],
       "dom": [
-        1,
+        4,
+        3
+      ],
+      "wyjazd": [
+        2,
+        4
+      ],
+      "kosze": [
+        1114,
+        1175
+      ],
+      "roznica": -61,
+      "strefa": "",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/9523/kks-polonia-warszawa.html"
+    },
+    {
+      "miejsce": 11,
+      "druzyna": "Datzzy Kotwica Port Kołobrzeg",
+      "pkt": 19,
+      "mecze": 13,
+      "bilans": [
+        6,
+        7
+      ],
+      "dom": [
+        2,
         4
       ],
       "wyjazd": [
@@ -296,20 +271,20 @@
         3
       ],
       "kosze": [
-        1041,
-        1087
+        1131,
+        1164
       ],
-      "roznica": -46,
+      "roznica": -33,
       "strefa": "",
       "link": "https://1lm.pzkosz.pl/druzyny/d/14306/datzzy-kotwica-port-kolobrzeg.html"
     },
     {
-      "miejsce": 13,
-      "druzyna": "BS Polonia Bytom",
-      "pkt": 16,
-      "mecze": 12,
+      "miejsce": 12,
+      "druzyna": "Solvera Sokół Łańcut",
+      "pkt": 18,
+      "mecze": 13,
       "bilans": [
-        4,
+        5,
         8
       ],
       "dom": [
@@ -317,24 +292,49 @@
         3
       ],
       "wyjazd": [
+        3,
+        5
+      ],
+      "kosze": [
+        1106,
+        1123
+      ],
+      "roznica": -17,
+      "strefa": "",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/12772/solvera-sokol-lancut.html"
+    },
+    {
+      "miejsce": 13,
+      "druzyna": "BS Polonia Bytom",
+      "pkt": 17,
+      "mecze": 13,
+      "bilans": [
+        4,
+        9
+      ],
+      "dom": [
+        2,
+        4
+      ],
+      "wyjazd": [
         2,
         5
       ],
       "kosze": [
-        1007,
-        1073
+        1091,
+        1174
       ],
-      "roznica": -66,
+      "roznica": -83,
       "strefa": "",
       "link": "https://1lm.pzkosz.pl/druzyny/d/10413/bs-polonia-bytom.html"
     },
     {
       "miejsce": 14,
       "druzyna": "SKS Fulimpex Starogard Gdański",
-      "pkt": 15,
-      "mecze": 12,
+      "pkt": 17,
+      "mecze": 13,
       "bilans": [
-        3,
+        4,
         9
       ],
       "dom": [
@@ -342,53 +342,28 @@
         4
       ],
       "wyjazd": [
-        1,
+        2,
         5
       ],
       "kosze": [
-        1020,
-        1075
+        1110,
+        1140
       ],
-      "roznica": -55,
+      "roznica": -30,
       "strefa": "",
       "link": "https://1lm.pzkosz.pl/druzyny/d/10435/sks-fulimpex-starogard-gdanski.html"
     },
     {
       "miejsce": 15,
-      "druzyna": "Weegree AZS Politechnika Opolska",
-      "pkt": 15,
-      "mecze": 12,
+      "druzyna": "Miasto Szkła Krosno",
+      "pkt": 16,
+      "mecze": 13,
       "bilans": [
         3,
-        9
-      ],
-      "dom": [
-        1,
-        5
-      ],
-      "wyjazd": [
-        2,
-        4
-      ],
-      "kosze": [
-        973,
-        1065
-      ],
-      "roznica": -92,
-      "strefa": "spadek",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/14301/weegree-azs-politechnika-opolska.html"
-    },
-    {
-      "miejsce": 16,
-      "druzyna": "Miasto Szkła Krosno",
-      "pkt": 14,
-      "mecze": 12,
-      "bilans": [
-        2,
         10
       ],
       "dom": [
-        1,
+        2,
         3
       ],
       "wyjazd": [
@@ -396,12 +371,37 @@
         7
       ],
       "kosze": [
-        962,
-        1034
+        1049,
+        1100
       ],
-      "roznica": -72,
+      "roznica": -51,
       "strefa": "spadek",
       "link": "https://1lm.pzkosz.pl/druzyny/d/4132/miasto-szkla-krosno.html"
+    },
+    {
+      "miejsce": 16,
+      "druzyna": "Weegree AZS Politechnika Opolska",
+      "pkt": 16,
+      "mecze": 13,
+      "bilans": [
+        3,
+        10
+      ],
+      "dom": [
+        1,
+        6
+      ],
+      "wyjazd": [
+        2,
+        4
+      ],
+      "kosze": [
+        1038,
+        1155
+      ],
+      "roznica": -117,
+      "strefa": "spadek",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/14301/weegree-azs-politechnika-opolska.html"
     }
   ]
 }

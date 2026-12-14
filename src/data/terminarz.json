@@ -2,7 +2,7 @@
   "sezon": "2026/2027",
   "rozgrywki": "1. Liga Mężczyzn",
   "zrodlo": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz/1.html",
-  "aktualizacja": "2026-12-06",
+  "aktualizacja": "2026-12-13",
   "miasta": {
     "SKS Fulimpex Starogard Gdański": "Starogard Gdański",
     "GKS Tychy": "Tychy",
@@ -146,7 +146,10 @@
       "data": "2026-12-13T15:00",
       "gospodarz": "ŁKS Coolpack Łódź",
       "gosc": "WKK Active Hotel Wrocław",
-      "wynik": null,
+      "wynik": [
+        96,
+        78
+      ],
       "link": "https://1lm.pzkosz.pl/mecz/223985/lks-coolpack-lodz---wkk-active-hotel-wroclaw.html",
       "bilety": "https://goingapp.pl/wydarzenie/lks-coolpack-lodz-sezon-2026-27/lodz-grudzien-2026"
     },
@@ -172,14 +175,14 @@
       "link": "https://1lm.pzkosz.pl/mecz/224008/lks-coolpack-lodz---sks-fulimpex-starogard-gdanski.html"
     },
     {
-      "data": "2027-01-09",
+      "data": "2027-01-09T20:00",
       "gospodarz": "GKS Tychy",
       "gosc": "ŁKS Coolpack Łódź",
       "wynik": null,
       "link": "https://1lm.pzkosz.pl/mecz/224015/gks-tychy---lks-coolpack-lodz.html"
     },
     {
-      "data": "2027-01-16",
+      "data": "2027-01-16T20:00",
       "gospodarz": "ŁKS Coolpack Łódź",
       "gosc": "BS Polonia Bytom",
       "wynik": null,

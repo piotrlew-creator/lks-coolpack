@@ -1,31 +1,31 @@
 {
   "_opis": "Podsumowanie ostatniego meczu na stronie startowej. Aktualizowane po każdym meczu. Pokazuje się tylko, gdy 'link' = link ostatniego rozegranego meczu w terminarz.json.",
-  "link": "https://1lm.pzkosz.pl/mecz/223974/zdrovo-polonia-1912-leszno---lks-coolpack-lodz.html",
+  "link": "https://1lm.pzkosz.pl/mecz/223985/lks-coolpack-lodz---wkk-active-hotel-wroclaw.html",
   "podsumowanie": {
-    "pl": "Pierwsza porażka lidera w tym sezonie. Polonia prowadziła po pierwszej kwarcie 31:21, ale do przerwy był już remis 48:48. Trzecią kwartę ŁKS wygrał 35:16 i odskoczył nawet na 25 punktów. Świetna skuteczność: 52% z gry i 14 celnych trójek. Na trybunach w Lesznie 1337 widzów.",
-    "en": "The league leaders’ first defeat of the season. Polonia led 31–21 after the first quarter, but it was 48–48 at half-time. ŁKS won the third quarter 35–16 and went as many as 25 points up. Sharp shooting: 52% from the field and 14 three-pointers. Attendance in Leszno: 1,337."
+    "pl": "Zwycięstwo od pierwszej do ostatniej minuty — ŁKS ani razu nie przegrywał. Do przerwy łodzianie prowadzili 52:36, w drugiej kwarcie nawet 20 punktami. Po trzeciej kwarcie WKK zbliżył się na sześć punktów (69:63), ale czwartą kwartę ŁKS wygrał 27:15. Aż 48 punktów spod kosza. Na trybunach Sport Areny 1089 kibiców. Dzięki wygranej ŁKS awansował na 2. miejsce w tabeli.",
+    "en": "A wire-to-wire win — ŁKS never trailed. They led 52–36 at half-time and by as many as 20 in the second quarter. WKK closed to 69–63 after three quarters, but ŁKS took the fourth 27–15, scoring 48 points in the paint overall. Attendance at Sport Arena: 1,089. The win lifts ŁKS to 2nd in the table."
   },
   "najlepsi": [
     {
-      "zawodnik": "michal-kolodziej",
+      "zawodnik": "artur-labinowicz",
       "pkt": 24,
-      "zb": 7,
+      "zb": 9,
       "as": 3,
-      "eval": 26
-    },
-    {
-      "zawodnik": "aleksander-lewandowski",
-      "pkt": 20,
-      "zb": 3,
-      "as": 10,
-      "eval": 26
+      "eval": 33
     },
     {
       "zawodnik": "jalen-sullinger",
-      "pkt": 17,
-      "zb": 4,
+      "pkt": 21,
+      "zb": 3,
       "as": 5,
       "eval": 21
+    },
+    {
+      "zawodnik": "aleksander-lewandowski",
+      "pkt": 16,
+      "zb": 9,
+      "as": 6,
+      "eval": 20
     }
   ]
 }

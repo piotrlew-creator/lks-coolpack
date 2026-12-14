@@ -21,7 +21,10 @@ const wszystkie = await aktualnosci();
 const plakat = (d?: string) => (d ? wszystkie.find((w) => w.data.mecz?.data === d)?.data.zdjecie : undefined);
 // Zapowiedź meczu, który już się odbył, znika z listy (wpis zostaje pod swoim adresem)
 const polskaTeraz = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Warsaw" }).replace(" ", "T").slice(0, 16);
-const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
+const widoczne = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
+// Wywiady mają własną sekcję; wśród ogłoszeń ich nie ma
+const wpisy = widoczne.filter((w) => !w.data.wywiad);
+const wywiady = widoczne.filter((w) => w.data.wywiad);
 ---
 
 <Base lang={lang} title={t(lang, "news.title")} description={t(lang, "news.lead")} alt={{ pl: u(ROUTES.aktualnosci.pl), en: u(ROUTES.aktualnosci.en) }} active="aktualnosci">
@@ -48,6 +51,19 @@ const wpisy = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.
               <MatchCard lang={lang} data={kolejnyMecz.data} rywal={kolejnyMecz.rywal} dom={kolejnyMecz.dom} miejsce={kolejnyMecz.hala} bilety={kolejnyMecz.bilety} transmisja={kolejnyMecz.transmisja} ics={kolejnyMecz.ics} mapa={kolejnyMecz.mapa} plakat={plakat(kolejnyMecz.data)} />
             </div>
           )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    wywiady.length > 0 && (
+      <section class="section news-list-sec" aria-labelledby="wyw-h">
+        <div class="wrap">
+          <h2 id="wyw-h" class="h-md social-h">{t(lang, "news.interviews")}</h2>
+          <ul class="news-list" role="list">
+            {wywiady.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
+          </ul>
         </div>
       </section>
     )
