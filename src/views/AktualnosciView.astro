@@ -22,7 +22,7 @@ const plakat = (d?: string) => (d ? wszystkie.find((w) => w.data.mecz?.data === 
 // Zapowiedź meczu, który już się odbył, znika z listy (wpis zostaje pod swoim adresem)
 const polskaTeraz = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Warsaw" }).replace(" ", "T").slice(0, 16);
 const widoczne = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
-// Wywiady mają własną sekcję; wśród ogłoszeń ich nie ma
+// Wywiady mają własną sekcję (wszystkie, od najnowszego, z datą publikacji); wśród ogłoszeń ich nie ma
 const wpisy = widoczne.filter((w) => !w.data.wywiad);
 const wywiady = widoczne.filter((w) => w.data.wywiad);
 ---
