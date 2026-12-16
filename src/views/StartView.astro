@@ -16,6 +16,7 @@ import { kolejnyMecz, najblizszyMecz } from "../lib/terminarz";
 import { type Lang, ROUTES, route, t } from "../i18n/ui";
 import { aktualnosci, wpisAktualny, skalaLogo, sponsorzy as getSponsorzy, sztab as getSztab, zawodnicy as getZawodnicy } from "../lib/data";
 import { u } from "../lib/url";
+import { polskiCzas } from "../lib/kalendarz";
 
 interface Props {
   lang: Lang;
@@ -34,6 +35,18 @@ const sponsors = await getSponsorzy();
 const zdjecieDruzyny: ImageMetadata | undefined = undefined;
 
 const mecz = najblizszyMecz;
+// Tytuł i opis dla Google: słowa, których szukają kibice (koszykówka, Łódź, mecz, bilety) + najbliższy mecz
+const seoTytul = lang === "en" ? "ŁKS CoolPack Łódź — Łódź basketball, Polish 1st League" : "ŁKS CoolPack Łódź — koszykówka mężczyzn, 1. liga";
+const kiedy = mecz
+  ? polskiCzas(mecz.data).toLocaleString(lang === "en" ? "en-GB" : "pl-PL", {
+      timeZone: "Europe/Warsaw", weekday: "short", day: "numeric", month: lang === "en" ? "short" : "2-digit",
+      ...(mecz.data.endsWith("T00:00") ? {} : { hour: "2-digit", minute: "2-digit" }),
+    })
+  : "";
+const seoOpis =
+  lang === "en"
+    ? `Men’s basketball in Łódź: ŁKS CoolPack in the Polish 1st League.${mecz ? ` Next game: ${kiedy} vs ${mecz.rywal} (${mecz.dom ? "home" : "away"}).` : ""} Fixtures, results, tickets and roster.`
+    : `Koszykówka mężczyzn w Łodzi: ŁKS CoolPack w 1. lidze.${mecz ? ` Najbliższy mecz: ${kiedy}, ${mecz.rywal} (${mecz.dom ? "u siebie" : "na wyjeździe"}).` : ""} Terminarz, wyniki, bilety i skład.`;
 // Wpis o najbliższym meczu nie dubluje karty meczu — karta prowadzi do niego przyciskiem
 const wszystkie = await aktualnosci();
 // Zapowiedź najbliższego meczu nie dubluje karty meczu powyżej
@@ -46,7 +59,7 @@ const widoczne = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mec
 const wpisy = widoczne.filter((w) => !w.data.wywiad).slice(0, 3);
 ---
 
-<Base lang={lang} alt={{ pl: u(ROUTES.start.pl), en: u(ROUTES.start.en) }} active="start">
+<Base lang={lang} fullTitle={seoTytul} description={seoOpis} alt={{ pl: u(ROUTES.start.pl), en: u(ROUTES.start.en) }} active="start">
   <!-- ══════════════ HERO ══════════════ -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__year" aria-hidden="true">{klub.rokZalozenia}</div>

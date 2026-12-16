@@ -7,6 +7,7 @@ import Silhouette from "../components/Silhouette.astro";
 import PlayerStats from "../components/PlayerStats.astro";
 import { type Lang, dataUr, kraj, liga, playerUrl, pozycje, route, t } from "../i18n/ui";
 import { paragraphs, pick } from "../lib/data";
+import staty from "../data/statystyki.json";
 import { u } from "../lib/url";
 
 interface Props {
@@ -34,15 +35,21 @@ const stats = [
   { k: t(lang, "team.since"), v: odSezonu },
   { k: t(lang, "team.prevClub"), v: poprzedni },
 ].filter((s) => s.v);
+// Tytuł i opis dla Google: odpowiada na „gdzie gra …” i pokazuje liczby z sezonu
+const st = (staty.zawodnicy as Record<string, { mecze: number; punktyNaMecz: number; zbiorkiNaMecz: number; asystyNaMecz: number }>)[p.id];
+const poz = pozycje(d.pozycje, lang).toLowerCase();
+const fx = (n: number) => (lang === "en" ? n.toFixed(1) : n.toFixed(1).replace(".", ","));
+const seoTytul = lang === "en" ? `${name} — ŁKS CoolPack Łódź basketball player (Polish 1st League)` : `${name} — koszykarz ŁKS CoolPack Łódź (1. liga)`;
 const desc =
   lang === "pl"
-    ? `${name} (#${d.numer}, ${pozycje(d.pozycje, lang).toLowerCase()}) — zawodnik ŁKS CoolPack Łódź. Statystyki sezonu i kariera.`
-    : `${name} (#${d.numer}, ${pozycje(d.pozycje, lang).toLowerCase()}) — ŁKS CoolPack Łódź player. Season stats and career.`;
+    ? `${name} (#${d.numer}, ${poz}) gra w ŁKS CoolPack Łódź w sezonie ${staty.sezon}.${st?.mecze ? ` Średnio ${fx(st.punktyNaMecz)} pkt, ${fx(st.zbiorkiNaMecz)} zb. i ${fx(st.asystyNaMecz)} as. na mecz.` : ""} Statystyki, kariera i profil zawodnika.`
+    : `${name} (#${d.numer}, ${poz}) plays for ŁKS CoolPack Łódź in the ${staty.sezon} season.${st?.mecze ? ` Averaging ${fx(st.punktyNaMecz)} pts, ${fx(st.zbiorkiNaMecz)} reb and ${fx(st.asystyNaMecz)} ast per game.` : ""} Stats, career and player profile.`;
 ---
 
 <Base
   lang={lang}
   title={name}
+  fullTitle={seoTytul}
   description={desc}
   alt={{ pl: playerUrl(p.id, "pl"), en: playerUrl(p.id, "en") }}
   active="sklad"

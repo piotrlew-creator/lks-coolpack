@@ -21,6 +21,8 @@ import { u } from "../lib/url";
 interface Props {
   lang: Lang;
   title?: string;
+  /** Pełny tytuł karty i wyniku w Google (bez dopisku „· ŁKS CoolPack Łódź”). */
+  fullTitle?: string;
   description?: string;
   /** Adresy tej samej strony w obu językach (do przełącznika i hreflang). */
   alt: { pl: string; en: string };
@@ -33,8 +35,8 @@ interface Props {
   noindex?: boolean;
 }
 
-const { lang, title, description = lang === "en" ? klub.opisEn : klub.opis, alt, active, ogImage, ogType } = Astro.props;
-const fullTitle = title ? `${title} · ${klub.nazwa}` : `${klub.nazwa} · ${lang === "en" ? "Polish 1st League" : klub.liga}`;
+const { lang, title, fullTitle: pelny, description = lang === "en" ? klub.opisEn : klub.opis, alt, active, ogImage, ogType } = Astro.props;
+const fullTitle = pelny ?? (title ? `${title} · ${klub.nazwa}` : `${klub.nazwa} · ${lang === "en" ? "Polish 1st League" : klub.liga}`);
 const site = Astro.site ?? new URL("https://lkscoolpacklodz.pl");
 const canonical = new URL(Astro.url.pathname, site).href;
 const altPl = new URL(alt.pl, site).href;

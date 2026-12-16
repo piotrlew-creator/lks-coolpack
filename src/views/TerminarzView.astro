@@ -58,7 +58,8 @@ const filtry = [
 <Base
   lang={lang}
   title={t(lang, "sched.title")}
-  description={t(lang, "sched.lead")}
+  fullTitle={lang === "en" ? "Fixtures, results and tickets · ŁKS CoolPack Łódź" : "Terminarz, wyniki i bilety · ŁKS CoolPack Łódź"}
+  description={lang === "en" ? "All ŁKS CoolPack Łódź games in the Polish 1st League: dates, times, results with box scores, tickets for home games and the league table." : "Wszystkie mecze ŁKS CoolPack Łódź w 1. lidze: daty i godziny, wyniki ze statystykami, bilety na mecze domowe i tabela ligi."}
   alt={{ pl: u(ROUTES.terminarz.pl), en: u(ROUTES.terminarz.en) }}
   active="terminarz"
 >
