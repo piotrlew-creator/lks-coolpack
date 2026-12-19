@@ -2,7 +2,7 @@
   "sezon": "2026/2027",
   "rozgrywki": "1. Liga Mężczyzn",
   "zrodlo": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz/1.html",
-  "aktualizacja": "2026-12-13",
+  "aktualizacja": "2026-12-19",
   "miasta": {
     "SKS Fulimpex Starogard Gdański": "Starogard Gdański",
     "GKS Tychy": "Tychy",
@@ -157,7 +157,10 @@
       "data": "2026-12-19T18:00",
       "gospodarz": "OPTeam Resovia Rzeszów",
       "gosc": "ŁKS Coolpack Łódź",
-      "wynik": null,
+      "wynik": [
+        96,
+        89
+      ],
       "link": "https://1lm.pzkosz.pl/mecz/223991/opteam-resovia-rzeszow---lks-coolpack-lodz.html"
     },
     {

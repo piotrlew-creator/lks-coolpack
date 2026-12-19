@@ -1,31 +1,31 @@
 {
   "_opis": "Podsumowanie ostatniego meczu na stronie startowej. Aktualizowane po każdym meczu. Pokazuje się tylko, gdy 'link' = link ostatniego rozegranego meczu w terminarz.json.",
-  "link": "https://1lm.pzkosz.pl/mecz/223985/lks-coolpack-lodz---wkk-active-hotel-wroclaw.html",
+  "link": "https://1lm.pzkosz.pl/mecz/223991/opteam-resovia-rzeszow---lks-coolpack-lodz.html",
   "podsumowanie": {
-    "pl": "Zwycięstwo od pierwszej do ostatniej minuty — ŁKS ani razu nie przegrywał. Do przerwy łodzianie prowadzili 52:36, w drugiej kwarcie nawet 20 punktami. Po trzeciej kwarcie WKK zbliżył się na sześć punktów (69:63), ale czwartą kwartę ŁKS wygrał 27:15. Aż 48 punktów spod kosza. Na trybunach Sport Areny 1089 kibiców. Dzięki wygranej ŁKS awansował na 2. miejsce w tabeli.",
-    "en": "A wire-to-wire win — ŁKS never trailed. They led 52–36 at half-time and by as many as 20 in the second quarter. WKK closed to 69–63 after three quarters, but ŁKS took the fourth 27–15, scoring 48 points in the paint overall. Attendance at Sport Arena: 1,089. The win lifts ŁKS to 2nd in the table."
+    "pl": "Wyrównany mecz, przegrany w końcówce. Prowadzenie zmieniało się aż 22 razy. Do przerwy ŁKS prowadził 46:41, a na kilka minut przed końcem 87:82. Ostatnie minuty Resovia wygrała jednak 14:2. Po trzech meczach przerwy wrócił Marcel Ponitka (14 pkt). Na trybunach w Rzeszowie 800 widzów.",
+    "en": "A tight game lost in the closing stages, with 22 lead changes. ŁKS led 46–41 at half-time and 87–82 a few minutes from the end, but Resovia finished on a 14–2 run. Marcel Ponitka returned after missing three games and scored 14 points. Attendance in Rzeszów: 800."
   },
   "najlepsi": [
     {
-      "zawodnik": "artur-labinowicz",
-      "pkt": 24,
+      "zawodnik": "maciej-bender",
+      "pkt": 18,
       "zb": 9,
-      "as": 3,
-      "eval": 33
+      "as": 0,
+      "eval": 27
     },
     {
       "zawodnik": "jalen-sullinger",
-      "pkt": 21,
-      "zb": 3,
-      "as": 5,
-      "eval": 21
+      "pkt": 28,
+      "zb": 1,
+      "as": 6,
+      "eval": 26
     },
     {
-      "zawodnik": "aleksander-lewandowski",
-      "pkt": 16,
-      "zb": 9,
-      "as": 6,
-      "eval": 20
+      "zawodnik": "artur-labinowicz",
+      "pkt": 10,
+      "zb": 7,
+      "as": 4,
+      "eval": 15
     }
   ]
 }
