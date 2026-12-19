@@ -2,7 +2,7 @@
 tytul: "Wywiad z Aleksandrem Lewandowskim: „Łódź bardzo mi się podoba”"
 tytulEn: "Interview with Aleksander Lewandowski: “I really like Łódź”"
 data: 2026-12-19
-lead: "Alek Lewandowski opowiada o życiu w Łodzi, finale 1. ligi w poprzednim sezonie, obozie na Litwie, poziomie ligi i swoich pasjach poza boiskiem. Przeczytaj cały wywiad!"
+lead: "Alek Lewandowski opowiada o życiu w Łodzi, finale 1. ligi w poprzednim sezonie, obozie na Litwie, poziomie ligi i swoich pasjach poza boiskiem."
 leadEn: "Alek Lewandowski talks about life in Łódź, last season’s 1st League final, the pre-season camp in Lithuania, the level of the league and his interests off the court. The interview is in Polish."
 zdjecie: ../../assets/aktualnosci/2026-12-19-wywiad-aleksander-lewandowski.jpg
 kadr: "50% 4%"

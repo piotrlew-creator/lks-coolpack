@@ -2,7 +2,7 @@
 tytul: "Wywiad z Norbertem Kulonem: „Chcę wrócić silniejszy”"
 tytulEn: "Interview with Norbert Kulon: “I want to come back stronger”"
 data: 2026-12-07
-lead: "Kapitan ŁKS CoolPack opowiada o początkach w Śląsku Wrocław, pracy z młodzieżą, kontuzji, formie zespołu i planach na przyszłość. Przeczytaj cały wywiad!"
+lead: "Kapitan ŁKS CoolPack opowiada o początkach w Śląsku Wrocław, pracy z młodzieżą, kontuzji, formie zespołu i planach na przyszłość."
 leadEn: "Our captain talks about his early days at Śląsk Wrocław, coaching young players, his injury, the team’s form and his plans for the future. The interview is in Polish."
 zdjecie: ../../assets/aktualnosci/2026-12-07-wywiad-norbert-kulon.jpg
 kadr: "50% 3%"
