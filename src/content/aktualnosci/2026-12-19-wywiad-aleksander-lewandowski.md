@@ -42,4 +42,6 @@ wywiad:
       o: |
         Gramy już 23 grudnia o godzinie 19:00 z Polonią Warszawa! Zapraszamy wszystkich kibiców!
   zakonczenie: "Bardzo dziękuję Ci za rozmowę i życzę powodzenia w najbliższym meczu!"
+  kiedy: "Wywiad przeprowadzono po 12. kolejce, przed meczem z WKK Wrocław (13 grudnia 2026)."
+  kiedyEn: "This interview was conducted after round 12, before the game against WKK Wrocław (13 December 2026)."
 ---

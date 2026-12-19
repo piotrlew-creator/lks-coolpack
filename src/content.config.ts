@@ -99,6 +99,8 @@ const aktualnosci = defineCollection({
           cytatPo: z.number().default(99), // po którym pytaniu pokazać cytat
           pytania: z.array(z.object({ p: z.string(), o: z.string() })),
           zakonczenie: z.string().optional(),
+          kiedy: z.string().optional(), // notka, kiedy przeprowadzono wywiad
+          kiedyEn: z.string().optional(),
         })
         .optional(),
       // Opcjonalnie: karta meczu we wpisie

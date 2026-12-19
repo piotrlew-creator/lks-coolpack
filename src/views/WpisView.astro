@@ -61,6 +61,7 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
         wyw && (
           <div class="qa" lang="pl">
             {t(lang, "news.plOnly") && <p class="qa__note" lang="en">{t(lang, "news.plOnly")}</p>}
+            {wyw.kiedy && <p class="qa__when" lang={lang}>{lang === "en" && wyw.kiedyEn ? wyw.kiedyEn : wyw.kiedy}</p>}
             {wyw.pytania.map((q, i) => (
               <>
                 <section class="qa__item">
@@ -259,6 +260,12 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
     border-left: 4px solid var(--red);
     background: var(--surface);
     font-size: 16px;
+  }
+  .qa__when {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    font-style: italic;
   }
   .qa__q {
     display: grid;
