@@ -21,6 +21,9 @@ const lead = pick(d.lead, d.leadEn, lang);
 const tresc = paragraphs(pick(d.tresc, d.trescEn, lang));
 const wyw = d.wywiad;
 const nr = (i: number) => String(i + 1).padStart(2, "0");
+// Strona EN pokazuje tłumaczenie, jeśli wywiad je ma; inaczej tekst polski z informacją
+const wywEn = lang === "en" && !!wyw && wyw.pytania.every((q) => q.pEn && q.oEn);
+const tr = (pl: string | undefined, en: string | undefined) => (wywEn && en ? en : pl);
 const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x)).slice(0, 3);
 ---
 
@@ -59,30 +62,30 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
       )}
       {
         wyw && (
-          <div class="qa" lang="pl">
-            {t(lang, "news.plOnly") && <p class="qa__note" lang="en">{t(lang, "news.plOnly")}</p>}
+          <div class="qa" lang={wywEn ? "en" : "pl"}>
+            {!wywEn && t(lang, "news.plOnly") && <p class="qa__note" lang="en">{t(lang, "news.plOnly")}</p>}
             {wyw.kiedy && <p class="qa__when" lang={lang}>{lang === "en" && wyw.kiedyEn ? wyw.kiedyEn : wyw.kiedy}</p>}
             {wyw.pytania.map((q, i) => (
               <>
                 <section class="qa__item">
                   <h2 class="qa__q">
                     <span class="qa__num" aria-hidden="true">{nr(i)}</span>
-                    {q.p}
+                    {tr(q.p, q.pEn)}
                   </h2>
                   <div class="qa__a">
                     <span class="qa__ini" aria-hidden="true">{wyw.inicjaly}</span>
-                    <div class="qa__txt">{paragraphs(q.o).map((p) => <p>{p}</p>)}</div>
+                    <div class="qa__txt">{paragraphs(tr(q.o, q.oEn) ?? "").map((p) => <p>{p}</p>)}</div>
                   </div>
                 </section>
                 {wyw.cytat && wyw.cytatPo === i + 1 && (
                   <blockquote class="qa__quote">
-                    <p>{wyw.cytat}</p>
+                    <p>{tr(wyw.cytat, wyw.cytatEn)}</p>
                     <cite>{wyw.rozmowca}</cite>
                   </blockquote>
                 )}
               </>
             ))}
-            {wyw.zakonczenie && <p class="qa__end">{wyw.zakonczenie}</p>}
+            {wyw.zakonczenie && <p class="qa__end">{tr(wyw.zakonczenie, wyw.zakonczenieEn)}</p>}
             {wyw.autor && <p class="qa__author" lang={lang}>{pick(wyw.autor, wyw.autorEn, lang)}</p>}
           </div>
         )

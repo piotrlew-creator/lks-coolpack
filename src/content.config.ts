@@ -96,9 +96,12 @@ const aktualnosci = defineCollection({
           autor: z.string().default(""),
           autorEn: z.string().default(""),
           cytat: z.string().optional(), // wyróżniony cytat w środku wywiadu
+          cytatEn: z.string().optional(),
           cytatPo: z.number().default(99), // po którym pytaniu pokazać cytat
-          pytania: z.array(z.object({ p: z.string(), o: z.string() })),
+          // pEn/oEn = tłumaczenie na stronę angielską (bez nich strona EN pokazuje wywiad po polsku)
+          pytania: z.array(z.object({ p: z.string(), o: z.string(), pEn: z.string().optional(), oEn: z.string().optional() })),
           zakonczenie: z.string().optional(),
+          zakonczenieEn: z.string().optional(),
           kiedy: z.string().optional(), // notka, kiedy przeprowadzono wywiad
           kiedyEn: z.string().optional(),
         })
