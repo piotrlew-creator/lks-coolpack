@@ -1,14 +1,14 @@
 ---
-tytul: "Zagraj w ŁKS! Trening naborowy 29 grudnia"
-tytulEn: "Play for ŁKS! Open tryout on 29 December"
+tytul: "Zagraj w ŁKS! Trening uzupełniający 29 grudnia"
+tytulEn: "Play for ŁKS! Open practice on 29 December"
 data: 2026-12-21
 wygasa: "2026-12-29T20:00"
-zdjecie: ../../assets/aktualnosci/2026-12-21-trening-naborowy.jpg
-kadr: "50% 9%"
+zdjecie: ../../assets/aktualnosci/2026-12-21-trening-uzupelniajacy.jpg
+kadr: "50% 56%"
 lead: "Roczniki 2009⁠–⁠2014, sprawdźcie się! We wtorek 29 grudnia o 18:00 w Zatoce Sportu szukamy zawodników do drużyn młodzieżowych ŁKS i Szkoły Gortata."
 leadEn: "Born between 2009 and 2014? Come and show us your game! On Tuesday 29 December at 6 pm, we’re looking for players for the ŁKS and Szkoła Gortata youth teams at Zatoka Sportu."
 tresc: |
-  Może to właśnie Ty będziesz kolejnym zawodnikiem ŁKS? Jeśli szukasz miejsca, w którym rozwiniesz swoje umiejętności, spełnisz sportowe marzenia i staniesz się częścią drużyny, przyjdź na nasz trening naborowy.
+  Może to właśnie Ty będziesz kolejnym zawodnikiem ŁKS? Jeśli szukasz miejsca, w którym rozwiniesz swoje umiejętności, spełnisz sportowe marzenia i staniesz się częścią drużyny, przyjdź na nasz trening uzupełniający.
 
   To dobra okazja, żeby poznać trenerów, zagrać z rówieśnikami i sprawdzić się na ich tle. Szukamy chłopaków, którzy uzupełnią składy naszych drużyn młodzieżowych.
 
@@ -16,7 +16,7 @@ tresc: |
 
   Spakuj strój i buty, weź kolegę i zacznij swoją koszykarską przygodę z ŁKS. Do zobaczenia na parkiecie!
 trescEn: |
-  Could you be the next ŁKS player? If you’re looking for a place to develop your skills, chase your sporting dreams and be part of a team, come to our open tryout.
+  Could you be the next ŁKS player? If you’re looking for a place to develop your skills, chase your sporting dreams and be part of a team, come to our open practice.
 
   It’s a great chance to meet the coaches, play with others your age and see how you measure up. We’re looking for boys to complete the rosters of our youth teams.
 
