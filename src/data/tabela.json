@@ -1,7 +1,7 @@
 {
   "sezon": "2026/2027",
   "zrodlo": "https://1lm.pzkosz.pl/tabele.html",
-  "aktualizacja": "2026-12-19",
+  "aktualizacja": "2026-12-20",
   "druzyny": [
     {
       "miejsce": 1,
@@ -80,6 +80,31 @@
     },
     {
       "miejsce": 4,
+      "druzyna": "Enea Basket Poznań",
+      "pkt": 23,
+      "mecze": 14,
+      "bilans": [
+        9,
+        5
+      ],
+      "dom": [
+        6,
+        2
+      ],
+      "wyjazd": [
+        3,
+        3
+      ],
+      "kosze": [
+        1259,
+        1169
+      ],
+      "roznica": 90,
+      "strefa": "playoff",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/7641/enea-basket-poznan.html"
+    },
+    {
+      "miejsce": 5,
       "druzyna": "PGE Spójnia Stargard",
       "pkt": 22,
       "mecze": 14,
@@ -104,7 +129,7 @@
       "link": "https://1lm.pzkosz.pl/druzyny/d/3022/pge-spojnia-stargard.html"
     },
     {
-      "miejsce": 5,
+      "miejsce": 6,
       "druzyna": "KSK Qemetica Noteć Inowrocław",
       "pkt": 22,
       "mecze": 14,
@@ -129,7 +154,7 @@
       "link": "https://1lm.pzkosz.pl/druzyny/d/11297/ksk-qemetica-notec-inowroclaw.html"
     },
     {
-      "miejsce": 6,
+      "miejsce": 7,
       "druzyna": "OPTeam Resovia Rzeszów",
       "pkt": 22,
       "mecze": 14,
@@ -154,7 +179,7 @@
       "link": "https://1lm.pzkosz.pl/druzyny/d/14302/opteam-resovia-rzeszow.html"
     },
     {
-      "miejsce": 7,
+      "miejsce": 8,
       "druzyna": "GKS Tychy",
       "pkt": 21,
       "mecze": 14,
@@ -177,31 +202,6 @@
       "roznica": 5,
       "strefa": "playoff",
       "link": "https://1lm.pzkosz.pl/druzyny/d/785/gks-tychy.html"
-    },
-    {
-      "miejsce": 8,
-      "druzyna": "Enea Basket Poznań",
-      "pkt": 21,
-      "mecze": 13,
-      "bilans": [
-        8,
-        5
-      ],
-      "dom": [
-        6,
-        2
-      ],
-      "wyjazd": [
-        2,
-        3
-      ],
-      "kosze": [
-        1170,
-        1094
-      ],
-      "roznica": 76,
-      "strefa": "playoff",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/7641/enea-basket-poznan.html"
     },
     {
       "miejsce": 9,
@@ -330,6 +330,31 @@
     },
     {
       "miejsce": 14,
+      "druzyna": "BS Polonia Bytom",
+      "pkt": 18,
+      "mecze": 14,
+      "bilans": [
+        4,
+        10
+      ],
+      "dom": [
+        2,
+        5
+      ],
+      "wyjazd": [
+        2,
+        5
+      ],
+      "kosze": [
+        1166,
+        1263
+      ],
+      "roznica": -97,
+      "strefa": "",
+      "link": "https://1lm.pzkosz.pl/druzyny/d/10413/bs-polonia-bytom.html"
+    },
+    {
+      "miejsce": 15,
       "druzyna": "Miasto Szkła Krosno",
       "pkt": 17,
       "mecze": 14,
@@ -350,33 +375,8 @@
         1173
       ],
       "roznica": -59,
-      "strefa": "",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/4132/miasto-szkla-krosno.html"
-    },
-    {
-      "miejsce": 15,
-      "druzyna": "BS Polonia Bytom",
-      "pkt": 17,
-      "mecze": 13,
-      "bilans": [
-        4,
-        9
-      ],
-      "dom": [
-        2,
-        4
-      ],
-      "wyjazd": [
-        2,
-        5
-      ],
-      "kosze": [
-        1091,
-        1174
-      ],
-      "roznica": -83,
       "strefa": "spadek",
-      "link": "https://1lm.pzkosz.pl/druzyny/d/10413/bs-polonia-bytom.html"
+      "link": "https://1lm.pzkosz.pl/druzyny/d/4132/miasto-szkla-krosno.html"
     },
     {
       "miejsce": 16,
