@@ -20,6 +20,10 @@ const tytul = pick(d.tytul, d.tytulEn, lang);
 const lead = pick(d.lead, d.leadEn, lang);
 const tresc = paragraphs(pick(d.tresc, d.trescEn, lang));
 const wyw = d.wywiad;
+const ogl = d.ogloszenie;
+// Wywiad i ogłoszenie z plakatem: zdjęcie obok tytułu (na telefonie pod nim)
+const okladka = !!(wyw || ogl) && !!d.zdjecie;
+const zewn = (adres: string) => (adres.startsWith("http") ? { target: "_blank", rel: "noopener" } : {});
 const nr = (i: number) => String(i + 1).padStart(2, "0");
 // Strona EN pokazuje tłumaczenie, jeśli wywiad je ma; inaczej tekst polski z informacją
 const wywEn = lang === "en" && !!wyw && wyw.pytania.every((q) => q.pEn && q.oEn);
@@ -28,9 +32,9 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
 ---
 
 <Base lang={lang} title={tytul} description={lead} alt={{ pl: newsUrl(w.id, "pl"), en: newsUrl(w.id, "en") }} active="aktualnosci" ogType="article">
-  <article class:list={["post", { "post--wywiad": wyw }]}>
+  <article class:list={["post", { "post--wywiad": wyw, "post--ogl": ogl }]}>
     <header class="post__head">
-      <div class:list={["wrap post__wrap", { "post__headgrid": wyw && d.zdjecie }]}>
+      <div class:list={["wrap post__wrap", { "post__headgrid": okladka }]}>
         <div>
           <a class="post__back" href={route("aktualnosci", lang)}>{t(lang, "news.back")}</a>
           <time class="post__date" datetime={d.data.toISOString().slice(0, 10)}>{wyw && <span class="post__tag">{t(lang, "news.interview")}</span>}{dataWpisu(d.data, lang)}</time>
@@ -48,13 +52,28 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
             )
           }
         </div>
-        {wyw && d.zdjecie && <Image class="post__cover" src={d.zdjecie} alt={wyw.rozmowca} widths={[400, 600, 800, 1000]} sizes="(min-width: 900px) 380px, 92vw" loading="eager" />}
+        {okladka && d.zdjecie && <Image class="post__cover" src={d.zdjecie} alt={wyw ? wyw.rozmowca : tytul} widths={[400, 600, 800, 1000]} sizes="(min-width: 900px) 380px, 92vw" loading="eager" />}
       </div>
     </header>
 
     <div class="wrap post__wrap post__body">
-      {!wyw && d.zdjecie && <Image class="post__img" src={d.zdjecie} alt="" widths={[600, 900, 1400]} sizes="(min-width: 900px) 820px, 92vw" />}
+      {!okladka && d.zdjecie && <Image class="post__img" src={d.zdjecie} alt="" widths={[600, 900, 1400]} sizes="(min-width: 900px) 820px, 92vw" />}
       {d.mecz && <MatchCard lang={lang} data={d.mecz.data} rywal={rywalZTerminarza(d.mecz.data, d.mecz.rywal)} dom={d.mecz.dom} miejsce={d.mecz.miejsce} kicker={t(lang, "news.match")} />}
+      {
+        ogl && (
+          <dl class="ogl">
+            {ogl.info.map((x) => (
+              <div class="ogl__row">
+                <dt>{pick(x.co, x.coEn, lang)}</dt>
+                <dd>
+                  {x.link ? <a href={x.link} {...zewn(x.link)}>{pick(x.tekst, x.tekstEn, lang)}</a> : pick(x.tekst, x.tekstEn, lang)}
+                  {x.dopisek && <span class="ogl__sub">{pick(x.dopisek, x.dopisekEn, lang)}</span>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )
+      }
       {tresc.length > 0 && (
         <div class="post__text">
           {tresc.map((p) => <p>{p}</p>)}
@@ -90,6 +109,16 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
           </div>
         )
       }
+      {
+        ogl && ogl.przyciski.length > 0 && (
+          <div class="ogl__btns">
+            {ogl.przyciski.map((b, i) => (
+              <a class:list={["btn", { "btn--ghost": i > 0 }]} href={b.adres} {...zewn(b.adres)}>{pick(b.tekst, b.tekstEn, lang)}</a>
+            ))}
+          </div>
+        )
+      }
+      {!ogl && (
       <div class="post__social">
         <Social lang={lang} size="lg" />
         {wyw?.zawodnik ? (
@@ -98,6 +127,7 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
           <a class="btn btn--ghost" href={route("terminarz", lang)}>{t(lang, "match.none.cta")}</a>
         )}
       </div>
+      )}
     </div>
   </article>
 
@@ -186,6 +216,55 @@ const inne = (await aktualnosci()).filter((x) => x.id !== w.id && wpisAktualny(x
     display: grid;
     gap: 18px;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  }
+  /* ── Ogłoszenie z plakatem ── */
+  .post--ogl .post__wrap {
+    max-width: 1040px;
+  }
+  .post--ogl .post__text {
+    max-width: 760px;
+  }
+  .ogl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 20px 32px;
+    margin: 0;
+    padding: clamp(20px, 3vw, 32px);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--red);
+    background: var(--surface);
+  }
+  .ogl dt {
+    margin-bottom: 4px;
+    font-family: var(--font-cond);
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--red);
+  }
+  .ogl dd {
+    margin: 0;
+    font-weight: 600;
+    font-size: clamp(18px, 1.6vw, 20px);
+    line-height: 1.35;
+  }
+  .ogl__sub {
+    display: block;
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--muted);
+  }
+  .ogl__btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 640px) {
+    .ogl__btns .btn {
+      width: 100%;
+    }
   }
   /* ── Wywiad ── */
   .post--wywiad .post__wrap {

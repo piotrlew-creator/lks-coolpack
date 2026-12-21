@@ -106,6 +106,24 @@ const aktualnosci = defineCollection({
           kiedyEn: z.string().optional(),
         })
         .optional(),
+      // Opcjonalnie: ogłoszenie z plakatem (np. trening naborowy) — plakat obok tytułu,
+      // ramka z najważniejszymi informacjami i przyciski pod treścią
+      ogloszenie: z
+        .object({
+          info: z.array(
+            z.object({
+              co: z.string(), // np. "Kiedy"
+              coEn: z.string().default(""),
+              tekst: z.string(),
+              tekstEn: z.string().default(""),
+              link: z.string().optional(), // mapa, telefon…
+              dopisek: z.string().default(""), // np. ulica i numer pod nazwą hali
+              dopisekEn: z.string().default(""),
+            }),
+          ),
+          przyciski: z.array(z.object({ tekst: z.string(), tekstEn: z.string().default(""), adres: z.string() })).default([]),
+        })
+        .optional(),
       // Opcjonalnie: karta meczu we wpisie
       mecz: z
         .object({
