@@ -17,6 +17,9 @@ const { lang } = Astro.props;
 const m = ostatni;
 // Podsumowanie i trzech najlepszych — tylko gdy dotyczą ostatniego meczu z terminarza
 const pods = m && podsumowanie.link === m.link ? podsumowanie : null;
+// Opcjonalnie: debiuty w tym meczu (pole „debiuty” w ostatni-mecz.json; po następnym meczu usunąć)
+type Debiuty = { tytul: Record<Lang, string>; tekst: Record<Lang, string>; gracze: { numer: number; imie: string; nazwisko: string; linia: Record<Lang, string>; eval: number }[] };
+const debiuty = (pods as { debiuty?: Debiuty } | null)?.debiuty;
 const kadra = await zawodnicy();
 const najlepsi = (pods?.najlepsi ?? [])
   .map((n) => ({ ...n, z: kadra.find((z) => z.id === n.zawodnik) }))
@@ -53,6 +56,20 @@ const prawa = m ? (m.dom ? { n: m.rywal, p: m.rywalPkt, lks: false } : { n: "ŁK
           <a class="last__link" href={m.link} target="_blank" rel="noopener">{t(lang, "sched.stats")}</a>
         </p>
         {pods && <p class="last__sum">{pods.podsumowanie[lang]}</p>}
+        {debiuty && (
+          <div class="last__deb">
+            <p class="last__debH">{debiuty.tytul[lang]}</p>
+            <ul class="last__debList" role="list">
+              {debiuty.gracze.map((g) => (
+                <li>
+                  <span class="last__debName"><span class="last__num">#{g.numer}</span> {g.imie} <strong>{g.nazwisko}</strong></span>
+                  <span class="last__line">{g.linia[lang]} <span class="last__eval">· EVAL {g.eval}</span></span>
+                </li>
+              ))}
+            </ul>
+            <p class="last__debTxt">{debiuty.tekst[lang]}</p>
+          </div>
+        )}
         {najlepsi.length > 0 && (
           <div class="last__top">
             <p class="last__topH">{t(lang, "last.top")}</p>
@@ -137,6 +154,48 @@ const prawa = m ? (m.dom ? { n: m.rywal, p: m.rywalPkt, lks: false } : { n: "ŁK
     margin-top: 16px;
     padding-top: 14px;
     border-top: 1px solid var(--border);
+  }
+  .last__deb {
+    margin-top: 16px;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 2px solid var(--red);
+    background: var(--white);
+  }
+  .last__debH {
+    margin: 0 0 10px;
+    font-family: var(--font-cond);
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: var(--red);
+  }
+  .last__debList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 10px 24px;
+  }
+  .last__debName,
+  .last__debList .last__line {
+    display: block;
+  }
+  .last__debName {
+    font-family: var(--font-cond);
+    font-weight: 600;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  .last__debName strong {
+    font-weight: 800;
+  }
+  .last__debTxt {
+    margin: 12px 0 0;
+    font-size: 15px;
+    line-height: 1.55;
   }
   .last__topH {
     margin: 0 0 8px;
@@ -319,6 +378,10 @@ const prawa = m ? (m.dom ? { n: m.rywal, p: m.rywalPkt, lks: false } : { n: "ŁK
     }
     .last__game > * {
       grid-column: 1;
+    }
+    /* debiuty na całą szerokość karty, pod podsumowaniem i najlepszymi */
+    .last__game .last__deb {
+      grid-column: 1 / -1;
     }
     .last__top {
       grid-column: 2 !important;

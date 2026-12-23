@@ -2,9 +2,9 @@
   "sezon": "2026/2027",
   "rozgrywki": "1. Liga Mężczyzn",
   "zrodlo": "https://1lm.pzkosz.pl/druzyny/d/14303/lks-coolpack-lodz/1.html",
-  "aktualizacja": "2026-12-19",
+  "aktualizacja": "2026-12-23",
   "miasta": {
-    "SKS Fulimpex Starogard Gdański": "Starogard Gdański",
+    "SKS Starogard Gdański": "Starogard Gdański",
     "GKS Tychy": "Tychy",
     "BS Polonia Bytom": "Bytom",
     "Enea Basket Poznań": "Poznań",
@@ -33,13 +33,13 @@
     },
     {
       "data": "2026-09-30T19:00",
-      "gospodarz": "SKS Fulimpex Starogard Gdański",
+      "gospodarz": "SKS Starogard Gdański",
       "gosc": "ŁKS Coolpack Łódź",
       "wynik": [
         83,
         101
       ],
-      "link": "https://1lm.pzkosz.pl/mecz/223888/sks-fulimpex-starogard-gdanski---lks-coolpack-lodz.html"
+      "link": "https://1lm.pzkosz.pl/mecz/223888/sks-starogard-gdanski---lks-coolpack-lodz.html"
     },
     {
       "data": "2026-10-03T13:00",
@@ -167,16 +167,19 @@
       "data": "2026-12-23T19:00",
       "gospodarz": "ŁKS Coolpack Łódź",
       "gosc": "KKS Polonia Warszawa",
-      "wynik": null,
+      "wynik": [
+        114,
+        60
+      ],
       "link": "https://1lm.pzkosz.pl/mecz/224000/lks-coolpack-lodz---kks-polonia-warszawa.html",
       "bilety": "https://goingapp.pl/wydarzenie/lks-coolpack-lodz-sezon-2026-27/lodz-grudzien-2026-2"
     },
     {
       "data": "2027-01-03T15:00",
       "gospodarz": "ŁKS Coolpack Łódź",
-      "gosc": "SKS Fulimpex Starogard Gdański",
+      "gosc": "SKS Starogard Gdański",
       "wynik": null,
-      "link": "https://1lm.pzkosz.pl/mecz/224008/lks-coolpack-lodz---sks-fulimpex-starogard-gdanski.html"
+      "link": "https://1lm.pzkosz.pl/mecz/224008/lks-coolpack-lodz---sks-starogard-gdanski.html"
     },
     {
       "data": "2027-01-09T20:00",

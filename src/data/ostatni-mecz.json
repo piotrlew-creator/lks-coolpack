@@ -1,31 +1,63 @@
 {
   "_opis": "Podsumowanie ostatniego meczu na stronie startowej. Aktualizowane po każdym meczu. Pokazuje się tylko, gdy 'link' = link ostatniego rozegranego meczu w terminarz.json.",
-  "link": "https://1lm.pzkosz.pl/mecz/223991/opteam-resovia-rzeszow---lks-coolpack-lodz.html",
+  "link": "https://1lm.pzkosz.pl/mecz/224000/lks-coolpack-lodz---kks-polonia-warszawa.html",
   "podsumowanie": {
-    "pl": "Wyrównany mecz, przegrany w końcówce. Prowadzenie zmieniało się aż 22 razy. Do przerwy ŁKS prowadził 46:41, a na kilka minut przed końcem 87:82. Ostatnie minuty Resovia wygrała jednak 14:2. Po trzech meczach przerwy wrócił Marcel Ponitka (14 pkt). Na trybunach w Rzeszowie 800 widzów.",
-    "en": "A tight game lost in the closing stages, with 22 lead changes. ŁKS led 46–41 at half-time and 87–82 a few minutes from the end, but Resovia finished on a 14–2 run. Marcel Ponitka returned after missing three games and scored 14 points. Attendance in Rzeszów: 800."
+    "pl": "Najwyższe zwycięstwo ŁKS w tym sezonie i najwięcej punktów zdobytych w jednym meczu. Łodzianie prowadzili od początku do końca: po pierwszej kwarcie 32:15, do przerwy 55:28, a w czwartej kwarcie nawet 56 punktami. Do tego 61% skuteczności z gry i aż 29 asyst. Na trybunach Sport Areny 1157 kibiców.",
+    "en": "ŁKS’s biggest win of the season, and their highest score in a single game. They led from start to finish: 32–15 after the first quarter, 55–28 at half-time and by as many as 56 points in the fourth. They shot 61% from the field and handed out 29 assists. Attendance at Sport Arena: 1,157."
   },
   "najlepsi": [
     {
-      "zawodnik": "maciej-bender",
-      "pkt": 18,
-      "zb": 9,
-      "as": 0,
-      "eval": 27
+      "zawodnik": "aleksander-lewandowski",
+      "pkt": 15,
+      "zb": 5,
+      "as": 5,
+      "eval": 23
     },
     {
-      "zawodnik": "jalen-sullinger",
-      "pkt": 28,
-      "zb": 1,
-      "as": 6,
-      "eval": 26
+      "zawodnik": "marcel-ponitka",
+      "pkt": 10,
+      "zb": 6,
+      "as": 8,
+      "eval": 23
     },
     {
       "zawodnik": "artur-labinowicz",
-      "pkt": 10,
-      "zb": 7,
-      "as": 4,
-      "eval": 15
+      "pkt": 16,
+      "zb": 4,
+      "as": 0,
+      "eval": 17
     }
-  ]
+  ],
+  "debiuty": {
+    "tytul": {
+      "pl": "Debiuty w 1. lidze",
+      "en": "1st League debuts"
+    },
+    "tekst": {
+      "pl": "Dwaj młodzieżowcy ŁKS, Tomasz Musialik i Szymon Rzeźniczak, zagrali w tym meczu po raz pierwszy w 1. lidze. Gratulujemy i trzymamy kciuki za kolejne, równie udane albo jeszcze lepsze występy na pierwszoligowych parkietach!",
+      "en": "Two ŁKS youth players, Tomasz Musialik and Szymon Rzeźniczak, played their first-ever 1st League game. Congratulations to both – we’ll be cheering them on to more performances just as good, or even better, at this level!"
+    },
+    "gracze": [
+      {
+        "numer": 11,
+        "imie": "Tomasz",
+        "nazwisko": "Musialik",
+        "linia": {
+          "pl": "5 pkt · 3 as. · 1 przechwyt · 12:50 min",
+          "en": "5 pts · 3 ast · 1 steal · 12:50 min"
+        },
+        "eval": 5
+      },
+      {
+        "numer": 55,
+        "imie": "Szymon",
+        "nazwisko": "Rzeźniczak",
+        "linia": {
+          "pl": "11 pkt · 3 zb. · 4/5 z gry · 6:30 min",
+          "en": "11 pts · 3 reb · 4/5 FG · 6:30 min"
+        },
+        "eval": 13
+      }
+    ]
+  }
 }
