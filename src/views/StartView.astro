@@ -55,7 +55,7 @@ const plakat = (d?: string) => (d ? wszystkie.find((w) => w.data.mecz?.data === 
 // Zapowiedź meczu, który już się odbył, znika z listy (wpis zostaje pod swoim adresem)
 const polskaTeraz = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Warsaw" }).replace(" ", "T").slice(0, 16);
 const widoczne = wszystkie.filter((w) => wpisAktualny(w) && !(mecz && w.data.mecz?.data === mecz.data) && !(w.data.mecz && w.data.mecz.data < polskaTeraz));
-// Ogłoszenia nad najbliższym meczem; wywiady są tylko na podstronie Aktualności (sekcja „Wywiady”)
+// Ogłoszenia pod meczami i miejscem w tabeli; wywiady są tylko na podstronie Aktualności (sekcja „Wywiady”)
 const wpisy = widoczne.filter((w) => !w.data.wywiad).slice(0, 3);
 ---
 
@@ -99,14 +99,6 @@ const wpisy = widoczne.filter((w) => !w.data.wywiad).slice(0, 3);
           <h2 id="news-h" class="h-lg">{t(lang, "news.title")}</h2>
         </div>
       </div>
-      {/* Ogłoszenia Klubu na górze, nad najbliższym meczem */}
-      {
-        wpisy.length > 0 && (
-          <ul class="news-home__list" role="list">
-            {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
-          </ul>
-        )
-      }
       {
         mecz && (
           <div class="news-home__match reveal">
@@ -130,6 +122,14 @@ const wpisy = widoczne.filter((w) => !w.data.wywiad).slice(0, 3);
         </div>
         <a class="btn" href={route("terminarz", lang)}>{t(lang, "match.none.cta")}</a>
       </div>
+      {/* Ogłoszenia Klubu na końcu sekcji: pod najbliższym meczem, ostatnim meczem i miejscem w tabeli */}
+      {
+        wpisy.length > 0 && (
+          <ul class="news-home__list" role="list">
+            {wpisy.map((w, i) => <li><NewsCard w={w} lang={lang} index={i} /></li>)}
+          </ul>
+        )
+      }
     </div>
   </section>
 
